@@ -1,0 +1,468 @@
+{
+  "name": "Retro & PlayStation ISO Collections (1fichier)",
+  "description": "Collection-level catalog for 1fichier directories. Tap an entry, pick a game in the PS5 browser, and let Pegasus DL capture the link. Real-Debrid unlocks it. Password for AlvRo packs: AlvRo (or ByAlvRo).",
+  "packages": [
+    {
+      "titleId": "PS2-REDUMP-EUR",
+      "title": "PS2 Redump - Europe",
+      "version": "1.0",
+      "description": "PlayStation 2 Redump Europe. 1fichier directory. Password: AlvRo.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/20X587CC", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS2-REDUMP-USA",
+      "title": "PS2 Redump - USA",
+      "version": "1.0",
+      "description": "PlayStation 2 Redump USA. 1fichier directory. Password: AlvRo.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/OIFDacJB", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS2-REDUMP-JPN",
+      "title": "PS2 Redump - Japan",
+      "version": "1.0",
+      "description": "PlayStation 2 Redump Japan. 1fichier directory. Password: AlvRo.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/Ij8c7c6t", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS2-REDUMP-ALL",
+      "title": "PS2 Redump - All Regions",
+      "version": "1.0",
+      "description": "PS2 Redump full set. 1fichier directory. Password: AlvRo.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/uExVcS2h", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS2-SCENE-ALL",
+      "title": "PS2 Scene ISOs - All",
+      "version": "1.0",
+      "description": "PS2 scene ISO collection. 1fichier directory. Password: AlvRo.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/7g2fi2iX", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS2-SCENE-A",
+      "title": "PS2 Scene ISOs - Letter A",
+      "version": "1.0",
+      "description": "PS2 scene ISOs starting with A. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/3Jfuy0wG", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS2-SCENE-B",
+      "title": "PS2 Scene ISOs - Letter B",
+      "version": "1.0",
+      "description": "PS2 scene ISOs starting with B. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/gNtJNfAl", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS2-SCENE-C",
+      "title": "PS2 Scene ISOs - Letter C",
+      "version": "1.0",
+      "description": "PS2 scene ISOs starting with C. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/s4DElwzi", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS2-SCENE-D",
+      "title": "PS2 Scene ISOs - Letter D",
+      "version": "1.0",
+      "description": "PS2 scene ISOs starting with D. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/57a6IAJ2", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS2-SCENE-S",
+      "title": "PS2 Scene ISOs - Letter S",
+      "version": "1.0",
+      "description": "PS2 scene ISOs starting with S. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/OWYrbePo", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS2-SCENE-Z",
+      "title": "PS2 Scene ISOs - Letter Z",
+      "version": "1.0",
+      "description": "PS2 scene ISOs starting with Z. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/HCPQ5wkj", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS3-SCENE-ALL",
+      "title": "PS3 ISO/SCENE - All",
+      "version": "1.0",
+      "description": "PS3 scene ISOs. 1fichier directory. Password: AlvRo.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/gmbuqat1", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS3-REDUMP-EUR",
+      "title": "PS3 Redump - Europe",
+      "version": "1.0",
+      "description": "PS3 Redump Europe. 1fichier directory. Password: AlvRo.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/BPwrcDwm", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS3-REDUMP-USA",
+      "title": "PS3 Redump - USA",
+      "version": "1.0",
+      "description": "PS3 Redump USA. 1fichier directory. Password: AlvRo.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/mkRXHjWc", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS3-REDUMP-JPN",
+      "title": "PS3 Redump - Japan",
+      "version": "1.0",
+      "description": "PS3 Redump Japan. 1fichier directory. Password: AlvRo.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/TiqoDu4w", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS3-PKG-SCENE",
+      "title": "PS3 PKG/SCENE",
+      "version": "1.0",
+      "description": "PS3 PKG scene releases. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/H0cV8NEQ", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS3-PSN",
+      "title": "PS3 PSN Collection",
+      "version": "1.0",
+      "description": "PS3 PSN games. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/GHPsH7BR", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS3-ALL",
+      "title": "PS3 All (AlvRo)",
+      "version": "1.0",
+      "description": "PS3 full collection. 1fichier directory. Password: AlvRo.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/dGaJHRTE", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS1-REDUMP-EUR",
+      "title": "PS1 Redump - Europe",
+      "version": "1.0",
+      "description": "PlayStation 1 Redump Europe. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/rVz3rHh9", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS1-REDUMP-USA",
+      "title": "PS1 Redump - USA",
+      "version": "1.0",
+      "description": "PlayStation 1 Redump USA. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/nfD5QXMl", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS1-REDUMP-JPN",
+      "title": "PS1 Redump - Japan",
+      "version": "1.0",
+      "description": "PlayStation 1 Redump Japan. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/aGfmwfkH", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS1-CHD-EUR",
+      "title": "PS1 CHD - Europe",
+      "version": "1.0",
+      "description": "PS1 CHD compressed images, Europe. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/ZrxAQHYy", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PS1-CHD-USA",
+      "title": "PS1 CHD - USA",
+      "version": "1.0",
+      "description": "PS1 CHD compressed images, USA. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/PWHVuz59", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PSP-ISO-NUM",
+      "title": "PSP ISO - Numbered",
+      "version": "1.0",
+      "description": "PSP ISO collection, numbered. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/pgQsZrcI", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PSP-ISO-UNNUM",
+      "title": "PSP ISO - Unnumbered",
+      "version": "1.0",
+      "description": "PSP ISO collection, unnumbered. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/DmxF5qaI", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PSP-PSN",
+      "title": "PSP PSN",
+      "version": "1.0",
+      "description": "PSP PSN games. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/xHslM3vu", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "PSP-PSX2PSP",
+      "title": "PSP PSX2PSP (PS1 on PSP)",
+      "version": "1.0",
+      "description": "PS1 games converted for PSP. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/OUiBqZiw", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "DC-EUR",
+      "title": "Dreamcast - Europe",
+      "version": "1.0",
+      "description": "Sega Dreamcast Europe. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/hhIFsCzs", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "DC-USA",
+      "title": "Dreamcast - USA",
+      "version": "1.0",
+      "description": "Sega Dreamcast USA. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/tCP7GVXW", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "DC-JPN",
+      "title": "Dreamcast - Japan",
+      "version": "1.0",
+      "description": "Sega Dreamcast Japan. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/FPgeEyur", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "SAT-EUR",
+      "title": "Saturn - Europe",
+      "version": "1.0",
+      "description": "Sega Saturn Europe. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/1VRssNyA", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "SAT-USA",
+      "title": "Saturn - USA",
+      "version": "1.0",
+      "description": "Sega Saturn USA. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/hW862dVa", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "SAT-JPN",
+      "title": "Saturn - Japan",
+      "version": "1.0",
+      "description": "Sega Saturn Japan. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/So76ednj", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "GENESIS",
+      "title": "Sega Genesis / Mega Drive",
+      "version": "1.0",
+      "description": "Sega Genesis / Mega Drive ROMs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/qZgqO0BI", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "MASTER-SYSTEM",
+      "title": "Sega Master System / Mark III",
+      "version": "1.0",
+      "description": "Sega Master System ROMs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/3WxkQNfX", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "GAME-GEAR",
+      "title": "Sega Game Gear",
+      "version": "1.0",
+      "description": "Sega Game Gear ROMs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/8RbASFph", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "SEGA-32X",
+      "title": "Sega 32X",
+      "version": "1.0",
+      "description": "Sega 32X ROMs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/ePi39RQt", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "SEGA-CD",
+      "title": "Sega CD / Mega CD",
+      "version": "1.0",
+      "description": "Sega CD / Mega CD images. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/049PVyEz", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "XBOX-ISO",
+      "title": "Xbox Classic ISO Redump",
+      "version": "1.0",
+      "description": "Original Xbox Redump ISOs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/qNQSYYB2", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "XBOX-JTAG",
+      "title": "Xbox Classic JTAG/RGH",
+      "version": "1.0",
+      "description": "Xbox Classic JTAG/RGH dumps. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/xBfbRMgY", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "XBOX-BIOS",
+      "title": "Xbox Classic BIOS",
+      "version": "1.0",
+      "description": "Xbox Classic BIOS files. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/92mLHPFJ", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "X360-SCENE",
+      "title": "Xbox 360 ISO Scene",
+      "version": "1.0",
+      "description": "Xbox 360 scene ISOs (ABGX patched). 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/7y88jSf3", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "X360-REDUMP",
+      "title": "Xbox 360 ISO Redump",
+      "version": "1.0",
+      "description": "Xbox 360 Redump ISOs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/evI2rviN", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "X360-DLC",
+      "title": "Xbox 360 DLC",
+      "version": "1.0",
+      "description": "Xbox 360 DLC pack. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/ZIulkoBQ", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "XBLA",
+      "title": "Xbox Live Arcade (XBLA)",
+      "version": "1.0",
+      "description": "XBLA games. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/JkJej5QK", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "XBLIG",
+      "title": "Xbox Live Indie Games (XBLIG)",
+      "version": "1.0",
+      "description": "XBLIG games. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/wWfLgcwt", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "NES",
+      "title": "Nintendo Entertainment System (NES)",
+      "version": "1.0",
+      "description": "NES ROM collection. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/vVp70HTj", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "FAMICOM-DISK",
+      "title": "Famicom Disk System",
+      "version": "1.0",
+      "description": "Famicom Disk System ROMs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/YW42xKYJ", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "SNES",
+      "title": "Super Nintendo (SNES)",
+      "version": "1.0",
+      "description": "SNES ROM collection. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/LxZIb983", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "N64",
+      "title": "Nintendo 64",
+      "version": "1.0",
+      "description": "Nintendo 64 ROMs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/HZ6pjZOF", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "GB",
+      "title": "Game Boy",
+      "version": "1.0",
+      "description": "Game Boy ROMs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/pXgv0T4C", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "GBC",
+      "title": "Game Boy Color",
+      "version": "1.0",
+      "description": "Game Boy Color ROMs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/qKKEGgf2", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "GBA",
+      "title": "Game Boy Advance",
+      "version": "1.0",
+      "description": "Game Boy Advance ROMs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/Kjqa9f22", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "NDS-0001",
+      "title": "Nintendo DS - 0001 to 7000",
+      "version": "1.0",
+      "description": "NDS ROMs numbered 0001-7000. 1fichier directory. Password: ByAlvRo.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/6pJgrZgx", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "NDS-X",
+      "title": "Nintendo DS - x001 to x196",
+      "version": "1.0",
+      "description": "NDS ROMs x001-x196. 1fichier directory. Password: ByAlvRo.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/m7ySKGMY", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "NDS-Z",
+      "title": "Nintendo DS - z001 to z110",
+      "version": "1.0",
+      "description": "NDS ROMs z001-z110. 1fichier directory. Password: ByAlvRo.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/lvQT6AI7", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "3DS-CIA-EUR",
+      "title": "3DS Legit CIA - Europe",
+      "version": "1.0",
+      "description": "Nintendo 3DS Legit CIA Europe. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/0eVpBvpk", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "3DS-CIA-WORLD",
+      "title": "3DS Legit CIA - World",
+      "version": "1.0",
+      "description": "Nintendo 3DS Legit CIA World. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/w0BJ4s1m", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "WIIU-VC-SNES",
+      "title": "Wii U Virtual Console - SNES",
+      "version": "1.0",
+      "description": "Wii U SNES Virtual Console. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/wbjpovz9", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "WIIU-VC-WII",
+      "title": "Wii U Virtual Console - Wii",
+      "version": "1.0",
+      "description": "Wii U Wii Virtual Console. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/3flnLad6", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "NEOGEO-CD",
+      "title": "SNK Neo Geo CD",
+      "version": "1.0",
+      "description": "Neo Geo CD ISOs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/POziGuYZ", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "NEOGEO-POCKET",
+      "title": "SNK Neo Geo Pocket / Color",
+      "version": "1.0",
+      "description": "Neo Geo Pocket and Color ROMs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/JMlzVBTd", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "TG16",
+      "title": "TurboGrafx-16 / PC Engine",
+      "version": "1.0",
+      "description": "TurboGrafx-16 / PC Engine ROMs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/X7m0Fhy3", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "TGCD",
+      "title": "TurboGrafx-CD / PC Engine CD",
+      "version": "1.0",
+      "description": "TurboGrafx-CD images. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/JFr1OeE1", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "VECTREX",
+      "title": "GCE Vectrex",
+      "version": "1.0",
+      "description": "Vectrex ROMs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/Qw8fyqYx", "requiresBrowser": true, "provider": "1fichier.com"}]
+    },
+    {
+      "titleId": "INTELLIVISION",
+      "title": "Mattel Intellivision",
+      "version": "1.0",
+      "description": "Intellivision ROMs. 1fichier directory.",
+      "downloadLinks": [{"name": "1fichier", "url": "https://1fichier.com/dir/3HicpjE4", "requiresBrowser": true, "provider": "1fichier.com"}]
+    }
+  ]
+}
