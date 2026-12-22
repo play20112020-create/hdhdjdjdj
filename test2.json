@@ -1,0 +1,78 @@
+{
+  "name": "Direct Test PS2 & PS3",
+  "description": "Direct ISO/ZIP links for testing Pegasus DL. No 1fichier folders.",
+  "packages": [
+    {
+      "titleId": "PS2-4X4EVO2",
+      "title": "PS2 - 4x4 Evo 2 (Europe)",
+      "version": "1.0",
+      "description": "Direct ISO from Archive.org. ~501 MB. Start with this one.",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct ISO",
+          "url": "https://archive.org/download/playstation-2-games-iso/4x4%20Evo%202%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-ARCANAHEART",
+      "title": "PS2 - Arcana Heart (USA)",
+      "version": "1.0",
+      "description": "Direct ISO from Archive.org. ~2.1 GB.",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct ISO",
+          "url": "https://archive.org/download/playstation-2-games-iso/Arcana%20Heart%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-EASPORTSACTIVE2",
+      "title": "PS3 - EA Sports Active 2 (Europe)",
+      "version": "1.0",
+      "description": "Direct ISO from Archive.org. ~3.9 GB. Large test file.",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct ISO",
+          "url": "https://archive.org/download/sony_playstation3_e/EA%20Sports%20Active%202%20-%20Personal%20Trainer%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-EASTROOPERS",
+      "title": "PS3 - E.X. Troopers (Japan)",
+      "version": "1.0",
+      "description": "Direct ISO from Archive.org. ~14.4 GB. Very large test file.",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct ISO",
+          "url": "https://archive.org/download/sony_playstation3_e/E.X.%20Troopers%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-GREGORYHORROR",
+      "title": "PS2 - Gregory Horror Show (Europe) - The-Eye ZIP",
+      "version": "1.0",
+      "description": "Direct ZIP from The-Eye.eu AlvRo mirror. Test with VPN if Archive.org is slow. Extract the ISO from the ZIP.",
+      "downloadLinks": [
+        {
+          "name": "The-Eye.eu direct ZIP",
+          "url": "https://the-eye.eu/alvro/Sony/PS2%20EUR/Gregory%20Horror%20Show%20%28Europe%29%20%28En%2CFr%2CDe%29.zip"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-SHINOBIDO",
+      "title": "PS2 - Shinobido: Way of the Ninja (Europe) - The-Eye ZIP",
+      "version": "1.0",
+      "description": "Direct ZIP from The-Eye.eu AlvRo mirror. Test with VPN if Archive.org is slow. Extract the ISO from the ZIP.",
+      "downloadLinks": [
+        {
+          "name": "The-Eye.eu direct ZIP",
+          "url": "https://the-eye.eu/alvro/Sony/PS2%20EUR/Shinobido%20-%20Way%20of%20the%20Ninja%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip"
+        }
+      ]
+    }
+  ]
+}
