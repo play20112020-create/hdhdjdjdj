@@ -1,0 +1,4518 @@
+{
+  "name": "PS2 Archive.org Collection",
+  "description": "Direct PS2 ISO downloads from Archive.org",
+  "packages": [
+    {
+      "titleId": "PS2-00001",
+      "title": "4x4 Evo 2 (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 478 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/4x4%20Evo%202%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00002",
+      "title": "Aeon Flux (Europe) (En,Fr,De,Es)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 5625 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Aeon%20Flux%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00003",
+      "title": "Aliens Versus Predator - Extinction (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 523 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Aliens%20Versus%20Predator%20-%20Extinction%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00004",
+      "title": "Arcana Heart (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2012 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Arcana%20Heart%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00005",
+      "title": "Area 51 (Germany) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3342 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Area%2051%20%28Germany%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00006",
+      "title": "Barbarian (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 443 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Barbarian%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00007",
+      "title": "Baroque (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2227 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Baroque%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00008",
+      "title": "Battlestar Galactica (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2208 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Battlestar%20Galactica%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00009",
+      "title": "Beverly Hills Cop (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 248 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Beverly%20Hills%20Cop%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00010",
+      "title": "Beyond Good & Evil (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2072 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Beyond%20Good%20%26%20Evil%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00011",
+      "title": "Black (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3733 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Black%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00012",
+      "title": "Burnout 2 - Point of Impact (Europe) (En,Fr,De,Es,It) (SLES-52968)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2965 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Burnout%202%20-%20Point%20of%20Impact%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28SLES-52968%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00013",
+      "title": "Burnout 3 - Takedown (Europe) (Fr,De,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3643 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Burnout%203%20-%20Takedown%20%28Europe%29%20%28Fr%2CDe%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00014",
+      "title": "Burnout Dominator (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4444 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Burnout%20Dominator%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00015",
+      "title": "Burnout Revenge (Europe) (Fr,De) (Demo)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 609 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Burnout%20Revenge%20%28Europe%29%20%28Fr%2CDe%29%20%28Demo%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00016",
+      "title": "Burnout Revenge (Europe, Australia) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3796 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Burnout%20Revenge%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00017",
+      "title": "Busin - Wizardry Alternative (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 554 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Busin%20-%20Wizardry%20Alternative%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00018",
+      "title": "Busin 0 - Wizardry Alternative Neo (Japan) (Taikenban)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1213 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Busin%200%20-%20Wizardry%20Alternative%20Neo%20%28Japan%29%20%28Taikenban%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00019",
+      "title": "Busou Renkin - Youkoso Papillon Park e (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2575 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Busou%20Renkin%20-%20Youkoso%20Papillon%20Park%20e%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00020",
+      "title": "Bust A Move - Dance Summit 2001 (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 604 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Bust%20A%20Move%20-%20Dance%20Summit%202001%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00021",
+      "title": "Bust-A-Bloc (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 113 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Bust-A-Bloc%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00022",
+      "title": "Butt-Ugly Martians - Zoom or Doom! (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 510 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Butt-Ugly%20Martians%20-%20Zoom%20or%20Doom%21%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00025",
+      "title": "Canis Canem Edit (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4422 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Canis%20Canem%20Edit%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00026",
+      "title": "Capcom Classics Collection (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2868 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Capcom%20Classics%20Collection%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00027",
+      "title": "Capcom Classics Collection Vol. 2 (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3082 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Capcom%20Classics%20Collection%20Vol.%202%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00028",
+      "title": "Captain Scarlet (Europe) (En,Fr,De,Es,It,Nl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 173 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Captain%20Scarlet%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00029",
+      "title": "Casper - Spirit Dimensions (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 620 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Casper%20-%20Spirit%20Dimensions%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00030",
+      "title": "Casper and the Ghostly Trio (Europe) (En,Fr,De,Es,It,Nl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 95 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Casper%20and%20the%20Ghostly%20Trio%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00031",
+      "title": "Casper's Scare School (Europe) (En,Fr,De,Es,It,Nl,Pt)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 72 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Casper%27s%20Scare%20School%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00032",
+      "title": "Castlevania (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2943 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Castlevania%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00033",
+      "title": "Castlevania - Curse of Darkness (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3656 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Castlevania%20-%20Curse%20of%20Darkness%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00034",
+      "title": "Castlevania - Lament of Innocence (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2887 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Castlevania%20-%20Lament%20of%20Innocence%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00035",
+      "title": "Castleween (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 613 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Castleween%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00036",
+      "title": "Ce-Pa 2001 (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 354 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Ce-Pa%202001%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00037",
+      "title": "Cel Damage Overdrive (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 325 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Cel%20Damage%20Overdrive%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00038",
+      "title": "Chain Dive (Japan) (Taikenban)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 259 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Chain%20Dive%20%28Japan%29%20%28Taikenban%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00039",
+      "title": "Chaos Field - New Order (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1458 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Chaos%20Field%20-%20New%20Order%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00040",
+      "title": "Chaos Legion (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4481 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Chaos%20Legion%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00041",
+      "title": "Chaos Wars (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1872 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Chaos%20Wars%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00042",
+      "title": "Choro Q (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3237 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Choro%20Q%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00043",
+      "title": "Chulip (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 592 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Chulip%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00023",
+      "title": "CID the Dummy (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 623 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/CID%20the%20Dummy%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00044",
+      "title": "City Crisis (Europe) (En,Fr,De,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 465 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/City%20Crisis%20%28Europe%29%20%28En%2CFr%2CDe%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00045",
+      "title": "Classic British Motor Racing (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 114 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Classic%20British%20Motor%20Racing%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00046",
+      "title": "Clock Tower 3 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4388 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Clock%20Tower%203%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00047",
+      "title": "Cold Fear (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3418 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Cold%20Fear%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00048",
+      "title": "Cold Winter (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3540 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Cold%20Winter%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00049",
+      "title": "Conan (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2469 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Conan%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00050",
+      "title": "Conflict - Vietnam (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2540 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Conflict%20-%20Vietnam%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00051",
+      "title": "Conflict Zone (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3275 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Conflict%20Zone%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00052",
+      "title": "Conspiracy - Weapons of Mass Destruction (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 600 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Conspiracy%20-%20Weapons%20of%20Mass%20Destruction%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00053",
+      "title": "Constantine (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4381 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Constantine%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00054",
+      "title": "Contra - Shattered Soldier (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4481 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Contra%20-%20Shattered%20Soldier%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00055",
+      "title": "Coraline (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4480 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Coraline%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00056",
+      "title": "Corvette (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1279 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Corvette%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00057",
+      "title": "Crash 'n' Burn (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1726 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Crash%20%27n%27%20Burn%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00058",
+      "title": "Crash - Mind over Mutant (Europe) (En,Sv,No,Da,Fi)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2733 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Crash%20-%20Mind%20over%20Mutant%20%28Europe%29%20%28En%2CSv%2CNo%2CDa%2CFi%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00059",
+      "title": "Crash Bandicoot - The Wrath of Cortex (Europe) (En,Fr,De,Es,It,Nl) (v2.01)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 500 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Crash%20Bandicoot%20-%20The%20Wrath%20of%20Cortex%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29%20%28v2.01%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00060",
+      "title": "Crash Nitro Kart (Europe) (En,Fr,De,Es,It,Nl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3018 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Crash%20Nitro%20Kart%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00063",
+      "title": "Crash of the Titans (Europe) (En,Sv,No,Da,Fi)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2122 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Crash%20of%20the%20Titans%20%28Europe%29%20%28En%2CSv%2CNo%2CDa%2CFi%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00061",
+      "title": "Crash Tag Team Racing (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4236 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Crash%20Tag%20Team%20Racing%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00062",
+      "title": "Crash Twinsanity (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2440 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Crash%20Twinsanity%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00064",
+      "title": "Crashed (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 480 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Crashed%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00065",
+      "title": "Crimson Sea 2 (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3611 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Crimson%20Sea%202%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00066",
+      "title": "Crimson Tears (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3876 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Crimson%20Tears%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00067",
+      "title": "Crisis Zone (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3852 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Crisis%20Zone%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00024",
+      "title": "CSI - Crime Scene Investigation (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3143 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/CSI%20-%20Crime%20Scene%20Investigation%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00068",
+      "title": "Cyber Troopers - Virtual-On Marz (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2894 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Cyber%20Troopers%20-%20Virtual-On%20Marz%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00069",
+      "title": "Dark Chronicle (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4475 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dark%20Chronicle%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00070",
+      "title": "Dark Cloud (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1811 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dark%20Cloud%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00071",
+      "title": "Detonator (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 515 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Detonator%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00072",
+      "title": "Deus Ex (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1343 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Deus%20Ex%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00073",
+      "title": "Devil Kings (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4461 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Devil%20Kings%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00074",
+      "title": "Digimon Rumble Arena 2 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1271 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Digimon%20Rumble%20Arena%202%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00075",
+      "title": "Digimon World 4 (Europe) (En,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1374 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Digimon%20World%204%20%28Europe%29%20%28En%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00076",
+      "title": "Dino Stalker (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2706 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dino%20Stalker%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00077",
+      "title": "Dirge of Cerberus - Final Fantasy VII (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3994 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dirge%20of%20Cerberus%20-%20Final%20Fantasy%20VII%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00078",
+      "title": "Disgaea - Hour of Darkness (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 588 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Disgaea%20-%20Hour%20of%20Darkness%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00079",
+      "title": "Disney-Pixar WALL-E - Der Letzte raeumt die Erde auf (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3045 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Disney-Pixar%20WALL-E%20-%20Der%20Letzte%20raeumt%20die%20Erde%20auf%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00080",
+      "title": "Dokapon Kingdom (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2932 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dokapon%20Kingdom%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00081",
+      "title": "Dokapon the World (Japan) (v1.03)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4048 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dokapon%20the%20World%20%28Japan%29%20%28v1.03%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00082",
+      "title": "Dot Hack G.U. Vol. 1 - Rebirth - Terminal Disc (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4226 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dot%20Hack%20G.U.%20Vol.%201%20-%20Rebirth%20-%20Terminal%20Disc%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00083",
+      "title": "Dot Hack G.U. Vol. 2 - Reminisce (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3930 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dot%20Hack%20G.U.%20Vol.%202%20-%20Reminisce%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00084",
+      "title": "Dot Hack G.U. Vol. 3 - Redemption (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4132 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dot%20Hack%20G.U.%20Vol.%203%20-%20Redemption%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00085",
+      "title": "Dot Hack Part 2 - Mutation (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3156 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dot%20Hack%20Part%202%20-%20Mutation%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00086",
+      "title": "Dot Hack Part 3 - Outbreak (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3743 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dot%20Hack%20Part%203%20-%20Outbreak%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00087",
+      "title": "Dot Hack Part 4 - Quarantine (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4304 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dot%20Hack%20Part%204%20-%20Quarantine%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00088",
+      "title": "Driv3r (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4080 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Driv3r%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00089",
+      "title": "Driven (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3121 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Driven%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00090",
+      "title": "Driven to Destruction (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1851 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Driven%20to%20Destruction%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00091",
+      "title": "Driver - Parallel Lines (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4261 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Driver%20-%20Parallel%20Lines%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00092",
+      "title": "Driving Emotion Type-S (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 506 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Driving%20Emotion%20Type-S%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00093",
+      "title": "Dropship - United Peace Force (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1955 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dropship%20-%20United%20Peace%20Force%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00094",
+      "title": "Dual Hearts (Japan) (Tentou-you Taikenban)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 366 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dual%20Hearts%20%28Japan%29%20%28Tentou-you%20Taikenban%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00095",
+      "title": "Dual Hearts (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1437 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dual%20Hearts%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00096",
+      "title": "Dynasty Warriors - Gundam 2 (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3378 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Dynasty%20Warriors%20-%20Gundam%202%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00097",
+      "title": "Echo Night - Beyond (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2081 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Echo%20Night%20-%20Beyond%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00098",
+      "title": "Eternal Poison (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4055 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Eternal%20Poison%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00099",
+      "title": "Fahrenheit (Europe) (En,Fr,De,Es)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3299 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Fahrenheit%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00100",
+      "title": "Final Fantasy X (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4388 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Final%20Fantasy%20X%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00101",
+      "title": "Final Fantasy X-2 (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3887 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Final%20Fantasy%20X-2%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00102",
+      "title": "Final Fantasy XII (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3861 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Final%20Fantasy%20XII%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00103",
+      "title": "Final Fantasy XII (USA) (Undub v1.01)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3878 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Final%20Fantasy%20XII%20%28USA%29%20%28Undub%20v1.01%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00104",
+      "title": "FlatOut (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4085 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/FlatOut%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00105",
+      "title": "Ford Mustang - The Legend Lives (Europe) (En,Fr,De,Es)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1496 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Ford%20Mustang%20-%20The%20Legend%20Lives%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00106",
+      "title": "Ford Racing 2 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 564 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Ford%20Racing%202%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00107",
+      "title": "Ford Racing 3 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 604 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Ford%20Racing%203%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00108",
+      "title": "Ford Street Racing (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 617 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Ford%20Street%20Racing%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00109",
+      "title": "Ford Street Racing XR Edition (Australia)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 354 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Ford%20Street%20Racing%20XR%20Edition%20%28Australia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00110",
+      "title": "Ford vs. Chevy (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2466 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Ford%20vs.%20Chevy%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00111",
+      "title": "Frogger - The Great Quest (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2467 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Frogger%20-%20The%20Great%20Quest%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00112",
+      "title": "Frogger Beyond (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1494 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Frogger%20Beyond%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00113",
+      "title": "Front Mission 4 (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1930 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Front%20Mission%204%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00114",
+      "title": "Front Mission 5 - Scars of the War (TRAD-E)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3737 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Front%20Mission%205%20-%20Scars%20of%20the%20War%20%28TRAD-E%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00115",
+      "title": "Futurama (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3182 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Futurama%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00117",
+      "title": "Garfield (Europe) (En,Fr,De,Es,It,Nl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 533 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Garfield%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00118",
+      "title": "Garfield - Lasagna World Tour (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 411 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Garfield%20-%20Lasagna%20World%20Tour%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00119",
+      "title": "Garfield - Saving Arlene (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 252 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Garfield%20-%20Saving%20Arlene%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00120",
+      "title": "Garfield 2 (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1193 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Garfield%202%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00121",
+      "title": "Gecko Blaster (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 56 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Gecko%20Blaster%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00122",
+      "title": "Gene Troopers (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1869 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Gene%20Troopers%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00123",
+      "title": "Genji (Europe, Australia) (En,Ja,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 7504 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Genji%20%28Europe%2C%20Australia%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00124",
+      "title": "George of the Jungle (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3990 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/George%20of%20the%20Jungle%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00125",
+      "title": "Germany's Next Topmodel (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 231 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Germany%27s%20Next%20Topmodel%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00126",
+      "title": "Getaway, The (Europe) (En,Fr,De,Es,It) (v2.03)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4280 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Getaway%2C%20The%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28v2.03%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00127",
+      "title": "Getaway, The - Black Monday (Europe) (En,Fr,De,Es,It,Nl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4016 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Getaway%2C%20The%20-%20Black%20Monday%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00131",
+      "title": "Ghost in the Shell - Stand Alone Complex (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4394 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Ghost%20in%20the%20Shell%20-%20Stand%20Alone%20Complex%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00128",
+      "title": "Ghost Master - The Gravenville Chronicles (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1280 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Ghost%20Master%20-%20The%20Gravenville%20Chronicles%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00129",
+      "title": "Ghost Rider (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2521 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Ghost%20Rider%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00130",
+      "title": "Ghost Vibration (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3173 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Ghost%20Vibration%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00132",
+      "title": "Ghostbusters - The Video Game (Europe) (En,Fr,De,Es,It,Nl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4461 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Ghostbusters%20-%20The%20Video%20Game%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00133",
+      "title": "Ghosthunter (Europe) (En,Fr,De,Es,It,Pt)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3995 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Ghosthunter%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00134",
+      "title": "Gladius (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2273 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Gladius%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00135",
+      "title": "Grand Theft Auto - Liberty City Stories (Germany) (En,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3824 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Grand%20Theft%20Auto%20-%20Liberty%20City%20Stories%20%28Germany%29%20%28En%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00136",
+      "title": "Grand Theft Auto - San Andreas (Europe, Australia) (En,Fr,De,Es,It) (v2.01)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4311 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Grand%20Theft%20Auto%20-%20San%20Andreas%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28v2.01%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00137",
+      "title": "Grand Theft Auto - San Andreas (Germany) (En,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4309 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Grand%20Theft%20Auto%20-%20San%20Andreas%20%28Germany%29%20%28En%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00138",
+      "title": "Grand Theft Auto - Vice City (Europe) (En,Fr,De,Es,It) (v3.00)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4481 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Grand%20Theft%20Auto%20-%20Vice%20City%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28v3.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00139",
+      "title": "Grand Theft Auto III (Europe) (En,Fr,De,Es,It) (v1.60)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4481 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Grand%20Theft%20Auto%20III%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28v1.60%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00140",
+      "title": "Grandia II (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1210 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Grandia%20II%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00141",
+      "title": "Great Escape, The (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3709 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Great%20Escape%2C%20The%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00142",
+      "title": "GrimGrimoire (Europe) (En,Ja)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1359 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/GrimGrimoire%20%28Europe%29%20%28En%2CJa%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00143",
+      "title": "Growlanser - Heritage of War (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3226 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Growlanser%20-%20Heritage%20of%20War%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00144",
+      "title": "Growlanser Generations (USA) (Disc 1) (Growlanser II - The Sense of Justice)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 572 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Growlanser%20Generations%20%28USA%29%20%28Disc%201%29%20%28Growlanser%20II%20-%20The%20Sense%20of%20Justice%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00145",
+      "title": "Growlanser Generations (USA) (Disc 2) (Growlanser III - The Dual Darkness)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 596 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Growlanser%20Generations%20%28USA%29%20%28Disc%202%29%20%28Growlanser%20III%20-%20The%20Dual%20Darkness%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00116",
+      "title": "GTC Africa (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 259 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/GTC%20Africa%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00146",
+      "title": "Gun (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2881 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Gun%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00147",
+      "title": "Gunbird Special Edition (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 372 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Gunbird%20Special%20Edition%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00148",
+      "title": "Gunblade NY & L.A. Machineguns Arcade Hits Pack (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4482 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Gunblade%20NY%20%26%20L.A.%20Machineguns%20Arcade%20Hits%20Pack%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00149",
+      "title": "Gundam Musou Special (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4256 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Gundam%20Musou%20Special%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00150",
+      "title": "Gunfighter II - Revenge of Jesse James (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 312 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Gunfighter%20II%20-%20Revenge%20of%20Jesse%20James%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00151",
+      "title": "Guy Game, The (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 7737 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Guy%20Game%2C%20The%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00152",
+      "title": "Half-Life (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 357 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Half-Life%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00153",
+      "title": "Hard Hitter Tennis (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 304 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Hard%20Hitter%20Tennis%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00154",
+      "title": "Haunted Mansion, The (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1337 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Haunted%20Mansion%2C%20The%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00155",
+      "title": "Honda Demo (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1378 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Honda%20Demo%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00156",
+      "title": "Intellivision Lives - The History of Video Gaming (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 621 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Intellivision%20Lives%20-%20The%20History%20of%20Video%20Gaming%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00157",
+      "title": "Iron Eagle Max (Europe) (En,Fr,De) (Beta)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1632 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Iron%20Eagle%20Max%20%28Europe%29%20%28En%2CFr%2CDe%29%20%28Beta%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00158",
+      "title": "Kessen III (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 5239 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Kessen%20III%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00159",
+      "title": "Kidou Senshi Gundam - Meguriai Sora (Japan) (Limited Box)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4428 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Kidou%20Senshi%20Gundam%20-%20Meguriai%20Sora%20%28Japan%29%20%28Limited%20Box%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00160",
+      "title": "Kidou Senshi Gundam - Ver. 1.5 (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3579 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Kidou%20Senshi%20Gundam%20-%20Ver.%201.5%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00161",
+      "title": "Kidou Senshi Gundam Seed (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 437 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Kidou%20Senshi%20Gundam%20Seed%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00162",
+      "title": "Kidou Senshi Gundam Seed - Owaranai Ashita e (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3996 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Kidou%20Senshi%20Gundam%20Seed%20-%20Owaranai%20Ashita%20e%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00163",
+      "title": "Kidou Senshi Gundam Seed Destiny - Generation of C.E. (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2155 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Kidou%20Senshi%20Gundam%20Seed%20Destiny%20-%20Generation%20of%20C.E.%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00164",
+      "title": "Killzone (Europe, Australia) (En,Fr,De,Es,It,Nl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4429 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Killzone%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00165",
+      "title": "Kingdom Hearts (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2636 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Kingdom%20Hearts%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00166",
+      "title": "Kingdom Hearts II (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3780 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Kingdom%20Hearts%20II%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00167",
+      "title": "L.A. Rush (Europe) (Beta) (2005-08-17)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3896 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/L.A.%20Rush%20%28Europe%29%20%28Beta%29%20%282005-08-17%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00169",
+      "title": "Legaia 2 - Duel Saga (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2365 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Legaia%202%20-%20Duel%20Saga%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00168",
+      "title": "LEGO Star Wars II - The Original Trilogy (Europe) (En,Fr,De,Es,It,Da)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4404 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/LEGO%20Star%20Wars%20II%20-%20The%20Original%20Trilogy%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CDa%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00170",
+      "title": "Little Britain - The Video Game (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 591 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Little%20Britain%20-%20The%20Video%20Game%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00171",
+      "title": "London Cab Challenge (Europe, Australia)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 82 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/London%20Cab%20Challenge%20%28Europe%2C%20Australia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00172",
+      "title": "Lost Passage (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4423 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Lost%20Passage%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00173",
+      "title": "Lotus Challenge (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 612 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Lotus%20Challenge%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00177",
+      "title": "Mafia (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3893 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mafia%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00178",
+      "title": "Magna Carta - Tears of Blood (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3392 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Magna%20Carta%20-%20Tears%20of%20Blood%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00179",
+      "title": "Maken Shao - Demon Sword (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3895 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Maken%20Shao%20-%20Demon%20Sword%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00180",
+      "title": "Mana Khemia - Alchemists of Al-Revis (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2868 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mana%20Khemia%20-%20Alchemists%20of%20Al-Revis%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00181",
+      "title": "Manhunt (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4481 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Manhunt%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00182",
+      "title": "Manhunt 2 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2536 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Manhunt%202%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00183",
+      "title": "Mark of Kri, The (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3348 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mark%20of%20Kri%2C%20The%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00184",
+      "title": "Mashed - Drive to Survive (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 406 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mashed%20-%20Drive%20to%20Survive%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00185",
+      "title": "Mashed - Fully Loaded (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 438 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mashed%20-%20Fully%20Loaded%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00186",
+      "title": "Max Payne (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4120 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Max%20Payne%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00187",
+      "title": "Max Payne 2 - The Fall of Max Payne (Germany) (En,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3799 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Max%20Payne%202%20-%20The%20Fall%20of%20Max%20Payne%20%28Germany%29%20%28En%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00188",
+      "title": "Maximo - Ghosts to Glory (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2165 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Maximo%20-%20Ghosts%20to%20Glory%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00174",
+      "title": "MDK2 - Armageddon (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 585 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/MDK2%20-%20Armageddon%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00189",
+      "title": "Medieval Games (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4482 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Medieval%20Games%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00190",
+      "title": "Mega Man X - Command Mission (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3090 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mega%20Man%20X%20-%20Command%20Mission%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00191",
+      "title": "Mega Man X7 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1550 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mega%20Man%20X7%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00192",
+      "title": "Mega Man X8 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3080 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mega%20Man%20X8%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00193",
+      "title": "Men in Black II - Alien Escape (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1528 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Men%20in%20Black%20II%20-%20Alien%20Escape%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00194",
+      "title": "Mercenaries (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4479 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mercenaries%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00195",
+      "title": "Mercenaries 2 - World in Flames (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4475 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mercenaries%202%20-%20World%20in%20Flames%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00196",
+      "title": "Mercury Meltdown Remix (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1794 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mercury%20Meltdown%20Remix%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00197",
+      "title": "Metal Arms - Glitch in the System (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2792 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Metal%20Arms%20-%20Glitch%20in%20the%20System%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00198",
+      "title": "Metal Gear Solid 2 - Sons of Liberty (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4358 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Metal%20Gear%20Solid%202%20-%20Sons%20of%20Liberty%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00199",
+      "title": "Metal Gear Solid 2 - Substance (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 6021 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Metal%20Gear%20Solid%202%20-%20Substance%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00200",
+      "title": "Metal Gear Solid 3 - Snake Eater (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4365 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Metal%20Gear%20Solid%203%20-%20Snake%20Eater%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00201",
+      "title": "Metal Gear Solid 3 - Subsistence (Germany) (Disc 1) (Subsistence Disc)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4341 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Metal%20Gear%20Solid%203%20-%20Subsistence%20%28Germany%29%20%28Disc%201%29%20%28Subsistence%20Disc%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00202",
+      "title": "Metal Gear Solid 3 - Subsistence (Germany) (Disc 2) (Persistence Disc)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2829 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Metal%20Gear%20Solid%203%20-%20Subsistence%20%28Germany%29%20%28Disc%202%29%20%28Persistence%20Disc%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00203",
+      "title": "Metal Gear Solid 3 - Subsistence (Germany) (Disc 3) (Existence Disc)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4413 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Metal%20Gear%20Solid%203%20-%20Subsistence%20%28Germany%29%20%28Disc%203%29%20%28Existence%20Disc%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00204",
+      "title": "Metal Saga (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1625 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Metal%20Saga%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00205",
+      "title": "Metal Slug 3 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1602 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Metal%20Slug%203%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00206",
+      "title": "Metal Slug 4 (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 114 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Metal%20Slug%204%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00207",
+      "title": "Metal Slug 5 (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 148 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Metal%20Slug%205%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00208",
+      "title": "Metal Slug Anthology (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1312 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Metal%20Slug%20Anthology%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00209",
+      "title": "Metropolismania (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 492 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Metropolismania%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00210",
+      "title": "Miami Vice (Europe) (En,Fr,De,Es,It,Nl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 454 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Miami%20Vice%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00211",
+      "title": "Michigan - Report from Hell (Europe) (En,Fr,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3916 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Michigan%20-%20Report%20from%20Hell%20%28Europe%29%20%28En%2CFr%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00212",
+      "title": "Micro Machines (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4077 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Micro%20Machines%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00213",
+      "title": "Midnight Club - Street Racing (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 455 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Midnight%20Club%20-%20Street%20Racing%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00214",
+      "title": "Midnight Club 3 - DUB Edition (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4393 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Midnight%20Club%203%20-%20DUB%20Edition%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00215",
+      "title": "Midnight Club 3 - DUB Edition Remix (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 8144 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Midnight%20Club%203%20-%20DUB%20Edition%20Remix%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00216",
+      "title": "Midnight Club II (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4370 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Midnight%20Club%20II%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00217",
+      "title": "Mighty Mulan (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 368 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mighty%20Mulan%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00218",
+      "title": "Minority Report - Everybody Runs (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1405 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Minority%20Report%20-%20Everybody%20Runs%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00219",
+      "title": "Mission - Impossible - Operation Surma (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1740 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mission%20-%20Impossible%20-%20Operation%20Surma%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00220",
+      "title": "Mister Mosquito (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 558 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mister%20Mosquito%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00221",
+      "title": "Mobile Light Force 2 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 365 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mobile%20Light%20Force%202%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00222",
+      "title": "Mobile Suit Gundam - Encounters in Space (U) Undub",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4434 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mobile%20Suit%20Gundam%20-%20Encounters%20in%20Space%20%28U%29%20Undub.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00223",
+      "title": "Mobile Suit Gundam - Encounters in Space (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4413 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mobile%20Suit%20Gundam%20-%20Encounters%20in%20Space%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00224",
+      "title": "Mobile Suit Gundam - Federation vs. Zeon (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4312 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mobile%20Suit%20Gundam%20-%20Federation%20vs.%20Zeon%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00226",
+      "title": "Mobile Suit Gundam - Gundam vs. Zeta Gundam (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4262 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mobile%20Suit%20Gundam%20-%20Gundam%20vs.%20Zeta%20Gundam%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00225",
+      "title": "Mobile Suit Gundam - Gundam vs. Zeta Gundam (USA) Undub",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1217 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mobile%20Suit%20Gundam%20-%20Gundam%20vs.%20Zeta%20Gundam%20%28USA%29%20Undub.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00227",
+      "title": "Mobile Suit Gundam - Journey to Jaburo (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4334 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mobile%20Suit%20Gundam%20-%20Journey%20to%20Jaburo%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00228",
+      "title": "Mobile Suit Gundam - Lost War Chronicles (Japan) (Limited Box)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2725 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mobile%20Suit%20Gundam%20-%20Lost%20War%20Chronicles%20%28Japan%29%20%28Limited%20Box%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00229",
+      "title": "Mobile Suit Gundam - Zeonic Front (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1985 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mobile%20Suit%20Gundam%20-%20Zeonic%20Front%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00230",
+      "title": "Mobile Suit Gundam Seed - Never Ending Tomorrow (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3989 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mobile%20Suit%20Gundam%20Seed%20-%20Never%20Ending%20Tomorrow%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00231",
+      "title": "Mobile Suit Gundam Seed - Never Ending Tomorrow (USA[Undub]",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3916 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mobile%20Suit%20Gundam%20Seed%20-%20Never%20Ending%20Tomorrow%20%28USA%5BUndub%5D.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00232",
+      "title": "Moderngroove - Ministry of Sound Edition (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2002 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Moderngroove%20-%20Ministry%20of%20Sound%20Edition%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00233",
+      "title": "Monster Attack (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 251 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Monster%20Attack%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00234",
+      "title": "Monster House (Europe) (En,Fr,De,Es)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1424 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Monster%20House%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00235",
+      "title": "Monster Hunter (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3828 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Monster%20Hunter%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00236",
+      "title": "Motion Gravure Series Megumi",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1810 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Motion%20Gravure%20Series%20Megumi.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00237",
+      "title": "Motion Gravure Series Mori Hiroko",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 620 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Motion%20Gravure%20Series%20Mori%20Hiroko.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00238",
+      "title": "Motion Gravure Series Nemoto Harumi",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 697 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Motion%20Gravure%20Series%20Nemoto%20Harumi.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00239",
+      "title": "MotorStorm - Arctic Edge (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru,El)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2003 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/MotorStorm%20-%20Arctic%20Edge%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%2CPl%2CRu%2CEl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00240",
+      "title": "Mountain Bike Adrenaline featuring Salomon (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 357 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Mountain%20Bike%20Adrenaline%20featuring%20Salomon%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00175",
+      "title": "MS Saga - A New Dawn (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1557 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/MS%20Saga%20-%20A%20New%20Dawn%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00176",
+      "title": "MTX Mototrax (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3849 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/MTX%20Mototrax%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00241",
+      "title": "Obliterate (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 91 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Obliterate%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00242",
+      "title": "ObsCure (Europe) (De,Es)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2639 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/ObsCure%20%28Europe%29%20%28De%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00243",
+      "title": "ObsCure II (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1948 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/ObsCure%20II%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00244",
+      "title": "Ocean Commander (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 184 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Ocean%20Commander%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00245",
+      "title": "Odin Sphere (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3170 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Odin%20Sphere%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00246",
+      "title": "Off Road (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 552 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Off%20Road%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00247",
+      "title": "Okami (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3233 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Okami%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00248",
+      "title": "Oni (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 611 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Oni%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00249",
+      "title": "OutRun 2006 - Coast 2 Coast (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1726 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/OutRun%202006%20-%20Coast%202%20Coast%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00250",
+      "title": "P2 Cheats - Volume 18 (UK) (Unl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 597 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/P2%20Cheats%20-%20Volume%2018%20%28UK%29%20%28Unl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00251",
+      "title": "P2 Cheats - Volume 19 (UK) (Unl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 597 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/P2%20Cheats%20-%20Volume%2019%20%28UK%29%20%28Unl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00252",
+      "title": "P2 Cheats - Volume 20 (UK) (Unl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 597 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/P2%20Cheats%20-%20Volume%2020%20%28UK%29%20%28Unl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00253",
+      "title": "P2 Cheats - Volume 21 (UK) (Unl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 597 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/P2%20Cheats%20-%20Volume%2021%20%28UK%29%20%28Unl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00254",
+      "title": "P2 Cheats - Volume 22 (UK) (Unl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 597 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/P2%20Cheats%20-%20Volume%2022%20%28UK%29%20%28Unl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00255",
+      "title": "Persona 3 FES (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4383 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Persona%203%20FES%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00256",
+      "title": "Persona 4 (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4202 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Persona%204%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00257",
+      "title": "Phantasy Star Universe (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4077 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Phantasy%20Star%20Universe%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00259",
+      "title": "Phantasy Star Universe (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4054 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Phantasy%20Star%20Universe%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00258",
+      "title": "Phantasy Star Universe (USA) SLUS-21194 (1.00)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4054 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Phantasy%20Star%20Universe%20%28USA%29%20SLUS-21194%20%281.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00260",
+      "title": "Phantasy Star Universe - Ambition of the Illuminus (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3574 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Phantasy%20Star%20Universe%20-%20Ambition%20of%20the%20Illuminus%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00261",
+      "title": "Phantasy Star Universe - Ambition of the Illuminus (USA) SLUS-21631 (1.00)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3532 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Phantasy%20Star%20Universe%20-%20Ambition%20of%20the%20Illuminus%20%28USA%29%20SLUS-21631%20%281.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00262",
+      "title": "Pitfall - The Lost Expedition (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1284 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Pitfall%20-%20The%20Lost%20Expedition%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00263",
+      "title": "Pitfall - The Lost Expedition (USA) SLUS-20408 (1.00)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1280 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Pitfall%20-%20The%20Lost%20Expedition%20%28USA%29%20SLUS-20408%20%281.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00264",
+      "title": "Primal Image Vol. 1 (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 457 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Primal%20Image%20Vol.%201%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00265",
+      "title": "Project Eden (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1592 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Project%20Eden%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00266",
+      "title": "R-Type Final (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4431 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/R-Type%20Final%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00267",
+      "title": "R-Type Final (Japan) (Taikenban)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 521 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/R-Type%20Final%20%28Japan%29%20%28Taikenban%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00269",
+      "title": "Red Faction (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1760 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Red%20Faction%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00270",
+      "title": "Red Faction II (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3776 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Red%20Faction%20II%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00271",
+      "title": "Red Star, The (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4463 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Red%20Star%2C%20The%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00272",
+      "title": "Reservoir Dogs (Europe) (En,Fr,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3554 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Reservoir%20Dogs%20%28Europe%29%20%28En%2CFr%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00273",
+      "title": "Resident Evil 4 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4353 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Resident%20Evil%204%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00274",
+      "title": "Return to Castle Wolfenstein - Operation Resurrection (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2293 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Return%20to%20Castle%20Wolfenstein%20-%20Operation%20Resurrection%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00268",
+      "title": "RLH - Run Like Hell (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4053 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/RLH%20-%20Run%20Like%20Hell%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00275",
+      "title": "Road Trip Adventure (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 513 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Road%20Trip%20Adventure%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00276",
+      "title": "RoadKill (Europe) (En,Fr,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3982 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/RoadKill%20%28Europe%29%20%28En%2CFr%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00277",
+      "title": "RoboCop (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 474 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/RoboCop%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00278",
+      "title": "Robot Warlords (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 607 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Robot%20Warlords%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00279",
+      "title": "Robot Wars - Arenas of Destruction (UK)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 430 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Robot%20Wars%20-%20Arenas%20of%20Destruction%20%28UK%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00280",
+      "title": "Robotech - Battlecry (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3868 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Robotech%20-%20Battlecry%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00281",
+      "title": "Robotech - Invasion (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4397 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Robotech%20-%20Invasion%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00282",
+      "title": "Robots (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3693 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Robots%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00283",
+      "title": "Rogue Galaxy (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 8090 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Rogue%20Galaxy%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00284",
+      "title": "Rogue Galaxy (Europe) (Undub)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 8055 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Rogue%20Galaxy%20%28Europe%29%20%28Undub%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00285",
+      "title": "Rogue Trooper (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4060 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Rogue%20Trooper%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00286",
+      "title": "Room Zoom - Race for Impact (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1254 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Room%20Zoom%20-%20Race%20for%20Impact%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00287",
+      "title": "Rule of Rose (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2598 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Rule%20of%20Rose%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00288",
+      "title": "Run Like Hell",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4053 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Run%20Like%20Hell.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00289",
+      "title": "Runabout 3 - Neo Age (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1960 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Runabout%203%20-%20Neo%20Age%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00290",
+      "title": "Rune - Viking Warlord (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 566 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Rune%20-%20Viking%20Warlord%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00293",
+      "title": "Samurai Western (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3560 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Samurai%20Western%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00294",
+      "title": "Scarface - The World Is Yours (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3433 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Scarface%20-%20The%20World%20Is%20Yours%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00291",
+      "title": "SCEE Catalogue Video (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1260 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/SCEE%20Catalogue%20Video%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00292",
+      "title": "SCEE Hits Demo (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4071 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/SCEE%20Hits%20Demo%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00295",
+      "title": "Scudetto 5 (Italy)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1289 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Scudetto%205%20%28Italy%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00296",
+      "title": "Second Sight (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4471 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Second%20Sight%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00297",
+      "title": "Secret Agent Clank (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3820 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Secret%20Agent%20Clank%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%2CPl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00298",
+      "title": "Sega Ages 2500 Series Vol. 14 - Alien Syndrome (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 369 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Sega%20Ages%202500%20Series%20Vol.%2014%20-%20Alien%20Syndrome%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00299",
+      "title": "Sega Ages 2500 Series Vol. 21 - SDI & Quartet - Sega System 16 Collection (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 570 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Sega%20Ages%202500%20Series%20Vol.%2021%20-%20SDI%20%26%20Quartet%20-%20Sega%20System%2016%20Collection%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00300",
+      "title": "Sega Classics Collection (Europe, Australia)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2921 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Sega%20Classics%20Collection%20%28Europe%2C%20Australia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00301",
+      "title": "Sega Genesis Collection (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3752 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Sega%20Genesis%20Collection%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00302",
+      "title": "Sega Mega Drive Collection (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3712 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Sega%20Mega%20Drive%20Collection%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00303",
+      "title": "Shadow Hearts (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3508 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shadow%20Hearts%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00304",
+      "title": "Shadow Hearts - Covenant (USA) (Disc 1)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3661 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shadow%20Hearts%20-%20Covenant%20%28USA%29%20%28Disc%201%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00309",
+      "title": "Shin Megami Tensei - Devil Summoner",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3040 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shin%20Megami%20Tensei%20-%20Devil%20Summoner.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00306",
+      "title": "Shin Megami Tensei - Devil Summoner - Raidou",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3040 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shin%20Megami%20Tensei%20-%20Devil%20Summoner%20-%20Raidou.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00305",
+      "title": "Shin Megami Tensei - Devil Summoner - Raidou Kuzunoha vs. The Soulless Army (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3040 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shin%20Megami%20Tensei%20-%20Devil%20Summoner%20-%20Raidou%20Kuzunoha%20vs.%20The%20Soulless%20Army%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00308",
+      "title": "Shin Megami Tensei - Devil Summoner 2 - Raidou",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3675 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shin%20Megami%20Tensei%20-%20Devil%20Summoner%202%20-%20Raidou.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00307",
+      "title": "Shin Megami Tensei - Devil Summoner 2 - Raidou Kuzunoha vs. King Abaddon (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3675 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shin%20Megami%20Tensei%20-%20Devil%20Summoner%202%20-%20Raidou%20Kuzunoha%20vs.%20King%20Abaddon%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00310",
+      "title": "Shin Megami Tensei - Digital Devil Saga (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4177 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shin%20Megami%20Tensei%20-%20Digital%20Devil%20Saga%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00311",
+      "title": "Shin Megami Tensei - Digital Devil Saga (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4329 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shin%20Megami%20Tensei%20-%20Digital%20Devil%20Saga%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00312",
+      "title": "Shin Megami Tensei - Digital Devil Saga 2 (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4350 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shin%20Megami%20Tensei%20-%20Digital%20Devil%20Saga%202%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00313",
+      "title": "Shin Megami Tensei - Lucifer's Call (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3821 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shin%20Megami%20Tensei%20-%20Lucifer%27s%20Call%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00314",
+      "title": "Shin Megami Tensei III - Nocturne (Japan) (Deluxe Pack)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2162 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shin%20Megami%20Tensei%20III%20-%20Nocturne%20%28Japan%29%20%28Deluxe%20Pack%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00315",
+      "title": "Shin Megami Tensei III - Nocturne (Japan) (Tsutaya Original Ver)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2162 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shin%20Megami%20Tensei%20III%20-%20Nocturne%20%28Japan%29%20%28Tsutaya%20Original%20Ver%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00316",
+      "title": "Shin Megami Tensei III - Nocturne (Japan) (Tsutaya Original Version)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2162 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shin%20Megami%20Tensei%20III%20-%20Nocturne%20%28Japan%29%20%28Tsutaya%20Original%20Version%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00317",
+      "title": "Shin Megami Tensei III - Nocturne Maniax (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3183 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shin%20Megami%20Tensei%20III%20-%20Nocturne%20Maniax%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00319",
+      "title": "Shin Megami Tensei III - Nocturne Maniax - Chronicle Edition",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3046 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shin%20Megami%20Tensei%20III%20-%20Nocturne%20Maniax%20-%20Chronicle%20Edition.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00318",
+      "title": "Shin Megami Tensei III - Nocturne Maniax - Chronicle Edition (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3046 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Shin%20Megami%20Tensei%20III%20-%20Nocturne%20Maniax%20-%20Chronicle%20Edition%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00320",
+      "title": "SkyGunner (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1172 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/SkyGunner%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00321",
+      "title": "Sol Divide (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 94 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Sol%20Divide%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00322",
+      "title": "Sony DVD Test Disc (World)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4482 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Sony%20DVD%20Test%20Disc%20%28World%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00323",
+      "title": "Soulcalibur III - Arcade Edition [v1.20]",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4191 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Soulcalibur%20III%20-%20Arcade%20Edition%20%5Bv1.20%5D.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00324",
+      "title": "Star Ocean - Till the End of Time (Europe) (Disc 1)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4441 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Star%20Ocean%20-%20Till%20the%20End%20of%20Time%20%28Europe%29%20%28Disc%201%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00325",
+      "title": "Star Ocean - Till the End of Time (Europe) (Disc 2)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4445 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Star%20Ocean%20-%20Till%20the%20End%20of%20Time%20%28Europe%29%20%28Disc%202%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00326",
+      "title": "Steambot Chronicles (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2638 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Steambot%20Chronicles%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00327",
+      "title": "Stella Deus - The Gate of Eternity (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4321 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Stella%20Deus%20-%20The%20Gate%20of%20Eternity%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00329",
+      "title": "Taito Legends (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 480 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Taito%20Legends%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00330",
+      "title": "Taito Legends 2 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3478 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Taito%20Legends%202%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00328",
+      "title": "TDU2",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3794 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/TDU2.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00331",
+      "title": "Terminator 3 - Rebellion der Maschinen (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3944 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Terminator%203%20-%20Rebellion%20der%20Maschinen%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00332",
+      "title": "Terminator, The - Dawn of Fate (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4400 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Terminator%2C%20The%20-%20Dawn%20of%20Fate%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00333",
+      "title": "Tetris Worlds (Europe) (En,Fr,De)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 562 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Tetris%20Worlds%20%28Europe%29%20%28En%2CFr%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00334",
+      "title": "The Document of Metal Gear Solid 2 (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3909 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/The%20Document%20of%20Metal%20Gear%20Solid%202%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00335",
+      "title": "Thing, The (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 368 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Thing%2C%20The%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00336",
+      "title": "Tomb Raider - Underworld (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3036 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Tomb%20Raider%20-%20Underworld%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00337",
+      "title": "Top Gear Dare Devil (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 379 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Top%20Gear%20Dare%20Devil%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00338",
+      "title": "Top Gun - Combat Zones (Europe) (En,Fr,De,Es,It,Nl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 609 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Top%20Gun%20-%20Combat%20Zones%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00339",
+      "title": "Top Spin (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3886 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Top%20Spin%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00340",
+      "title": "Torino 2006 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 536 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Torino%202006%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00341",
+      "title": "Torrente 3 - The Protector (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4052 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Torrente%203%20-%20The%20Protector%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00342",
+      "title": "Total Overdose (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4481 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Total%20Overdose%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00343",
+      "title": "True Crime - New York City (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3017 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/True%20Crime%20-%20New%20York%20City%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00344",
+      "title": "True Crime - Streets of LA (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2750 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/True%20Crime%20-%20Streets%20of%20LA%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00345",
+      "title": "Tsugunai (Japan)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 616 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Tsugunai%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00346",
+      "title": "Tsugunai - Atonement (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 615 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Tsugunai%20-%20Atonement%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00347",
+      "title": "Tube Mania (Europe) (Fr,Nl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 308 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Tube%20Mania%20%28Europe%29%20%28Fr%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00348",
+      "title": "Twenty 2 Party (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 162 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Twenty%202%20Party%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00349",
+      "title": "Twin Caliber (Germany) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 926 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Twin%20Caliber%20%28Germany%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00350",
+      "title": "Twisted Metal - Black (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1675 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Twisted%20Metal%20-%20Black%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00351",
+      "title": "V.I.P. (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 600 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/V.I.P.%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00352",
+      "title": "V8 Supercars Australia 3 (Australia)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4480 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/V8%20Supercars%20Australia%203%20%28Australia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00353",
+      "title": "Valkyrie Profile 2 - Silmeria (Germany)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4452 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Valkyrie%20Profile%202%20-%20Silmeria%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00354",
+      "title": "Vexx (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3747 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Vexx%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00355",
+      "title": "Vietcong - Purple Haze (Europe) (En,Fr,De,Es)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1619 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Vietcong%20-%20Purple%20Haze%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00356",
+      "title": "Viewtiful Joe (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2869 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Viewtiful%20Joe%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00357",
+      "title": "Virtua Quest (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1578 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Virtua%20Quest%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00358",
+      "title": "Virtual View Nemoto Harumi Eyes Play",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3568 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Virtual%20View%20Nemoto%20Harumi%20Eyes%20Play.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00359",
+      "title": "Warriors, The (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4071 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Warriors%2C%20The%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00360",
+      "title": "Wild Arms 3 (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3402 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Wild%20Arms%203%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00361",
+      "title": "Wizardry - Tale of the Forsaken Land (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 553 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Wizardry%20-%20Tale%20of%20the%20Forsaken%20Land%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00362",
+      "title": "X Squad (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 416 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/X%20Squad%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00363",
+      "title": "X-Files, The - Resist or Serve (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 2498 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/X-Files%2C%20The%20-%20Resist%20or%20Serve%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00364",
+      "title": "Xena - Warrior Princess (Europe) (En,Fr,De,Es,It,Nl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 201 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Xena%20-%20Warrior%20Princess%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00365",
+      "title": "Xenosaga Episode I - Der Wille zur Macht (USA)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 8076 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Xenosaga%20Episode%20I%20-%20Der%20Wille%20zur%20Macht%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00366",
+      "title": "Xenosaga Episode II - Jenseits von Gut und Boese (Europe) (En,Fr,De) (Disc 1)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4480 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Xenosaga%20Episode%20II%20-%20Jenseits%20von%20Gut%20und%20Boese%20%28Europe%29%20%28En%2CFr%2CDe%29%20%28Disc%201%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00367",
+      "title": "Xenosaga Episode II - Jenseits von Gut und Boese (Europe) (En,Fr,De) (Disc 2)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4477 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Xenosaga%20Episode%20II%20-%20Jenseits%20von%20Gut%20und%20Boese%20%28Europe%29%20%28En%2CFr%2CDe%29%20%28Disc%202%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00368",
+      "title": "Xenosaga Episode III - Also sprach Zarathustra (USA) (Disc 1)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3742 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Xenosaga%20Episode%20III%20-%20Also%20sprach%20Zarathustra%20%28USA%29%20%28Disc%201%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00369",
+      "title": "Xenosaga Episode III - Also sprach Zarathustra (USA) (Disc 2)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4307 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Xenosaga%20Episode%20III%20-%20Also%20sprach%20Zarathustra%20%28USA%29%20%28Disc%202%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00370",
+      "title": "Xyanide - Resurrection (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 3474 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Xyanide%20-%20Resurrection%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00371",
+      "title": "Yakuza (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 4261 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Yakuza%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00372",
+      "title": "Yakuza 2 (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 7904 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Yakuza%202%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00373",
+      "title": "Yakuza Fury (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 147 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Yakuza%20Fury%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00374",
+      "title": "Zapper (Europe) (En,Fr,De,Es,It,Nl)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 478 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Zapper%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00375",
+      "title": "Zombie Hunters 2 (Europe)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 619 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Zombie%20Hunters%202%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS2-00376",
+      "title": "Zone of the Enders (Europe) (En,Fr,De,It)",
+      "version": "1.0",
+      "description": "PS2 direct from Archive.org - 1833 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/playstation-2-games-iso/Zone%20of%20the%20Enders%20%28Europe%29%20%28En%2CFr%2CDe%2CIt%29.iso"
+        }
+      ]
+    }
+  ]
+}
