@@ -1,5 +1,3846 @@
 {
   "name": "PS3 Archive.org Collection",
   "description": "Direct PS3 ISO downloads from Archive.org",
-  "packages": []
+  "packages": [
+    {
+      "titleId": "PS3-00001",
+      "title": "ABC Wipeout 2 (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 1441 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/ABC%20Wipeout%202%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00007",
+      "title": "Absolute Supercars (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 3192 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Absolute%20Supercars%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00002",
+      "title": "AC-DC Live - Rock Band (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 2818 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/AC-DC%20Live%20-%20Rock%20Band%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00003",
+      "title": "AC-DC Live - Rock Band Track Pack (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 3292 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/AC-DC%20Live%20-%20Rock%20Band%20Track%20Pack%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00008",
+      "title": "Accel World - Gin'yoku no Kakusei (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 4616 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Accel%20World%20-%20Gin%27yoku%20no%20Kakusei%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00009",
+      "title": "Accel World - Kasoku no Chouten (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 5018 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Accel%20World%20-%20Kasoku%20no%20Chouten%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00010",
+      "title": "Ace Combat - Assault Horizon (Asia) (En,Ja)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 7212 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Ace%20Combat%20-%20Assault%20Horizon%20%28Asia%29%20%28En%2CJa%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00011",
+      "title": "Ace Combat - Assault Horizon (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 7212 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Ace%20Combat%20-%20Assault%20Horizon%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00012",
+      "title": "Ace Combat - Assault Horizon (Europe) (En,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 7212 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Ace%20Combat%20-%20Assault%20Horizon%20%28Europe%29%20%28En%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00013",
+      "title": "Ace Combat - Assault Horizon (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 7212 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Ace%20Combat%20-%20Assault%20Horizon%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00014",
+      "title": "Ace Combat - Assault Horizon (USA) (En,Fr,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 7212 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Ace%20Combat%20-%20Assault%20Horizon%20%28USA%29%20%28En%2CFr%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00015",
+      "title": "Adam's Venture - Chronicles (Brazil) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 1756 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Adam%27s%20Venture%20-%20Chronicles%20%28Brazil%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00016",
+      "title": "Adam's Venture - Chronicles (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 1756 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Adam%27s%20Venture%20-%20Chronicles%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00017",
+      "title": "Adidas miCoach (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 20382 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Adidas%20miCoach%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00018",
+      "title": "Adidas miCoach (USA) (En,Fr,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 20377 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Adidas%20miCoach%20%28USA%29%20%28En%2CFr%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00019",
+      "title": "Adventure Time - Explore the Dungeon Because I Don't Know! (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 1111 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Adventure%20Time%20-%20Explore%20the%20Dungeon%20Because%20I%20Don%27t%20Know%21%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00020",
+      "title": "Adventure Time - Explore the Dungeon Because I Don't Know! (USA) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 1111 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Adventure%20Time%20-%20Explore%20the%20Dungeon%20Because%20I%20Don%27t%20Know%21%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00021",
+      "title": "Adventure Time - Finn & Jake Investigations (Europe) (En,Fr,De,Es,It,Pt)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 1513 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Adventure%20Time%20-%20Finn%20%26%20Jake%20Investigations%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00022",
+      "title": "Adventure Time - Finn & Jake Investigations (USA) (En,Fr,De,Es,It,Pt)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 1514 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Adventure%20Time%20-%20Finn%20%26%20Jake%20Investigations%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00023",
+      "title": "Adventure Time - Nameless Oukoku no 3-nin no Princess (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 586 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Adventure%20Time%20-%20Nameless%20Oukoku%20no%203-nin%20no%20Princess%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00024",
+      "title": "Adventure Time - The Secret of the Nameless Kingdom (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 578 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Adventure%20Time%20-%20The%20Secret%20of%20the%20Nameless%20Kingdom%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00025",
+      "title": "Adventure Time - The Secret of the Nameless Kingdom (USA) (En,Fr,Es,Pt)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 578 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Adventure%20Time%20-%20The%20Secret%20of%20the%20Nameless%20Kingdom%20%28USA%29%20%28En%2CFr%2CEs%2CPt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00026",
+      "title": "Adventures of Tintin, The - The Game (USA) (En,Fr,Es,Pt)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 7485 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Adventures%20of%20Tintin%2C%20The%20-%20The%20Game%20%28USA%29%20%28En%2CFr%2CEs%2CPt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00027",
+      "title": "Adventures of Tintin, The - The Secret of the Unicorn (Europe) (En,Fr,De,Es,It,Nl,Sv,No,Da,Fi)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 7485 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Adventures%20of%20Tintin%2C%20The%20-%20The%20Secret%20of%20the%20Unicorn%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CSv%2CNo%2CDa%2CFi%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00028",
+      "title": "Adventures of Tintin, The - The Secret of the Unicorn (Europe) (Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 7186 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Adventures%20of%20Tintin%2C%20The%20-%20The%20Secret%20of%20the%20Unicorn%20%28Europe%29%20%28Pl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00029",
+      "title": "Aegis of Earth - Protonovus Assault (Europe)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 1333 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Aegis%20of%20Earth%20-%20Protonovus%20Assault%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00030",
+      "title": "Aegis of Earth - Protonovus Assault (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 1316 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Aegis%20of%20Earth%20-%20Protonovus%20Assault%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00004",
+      "title": "AFL Live (Australia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 1750 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/AFL%20Live%20%28Australia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00005",
+      "title": "AFL Live 2 (Australia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 3443 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/AFL%20Live%202%20%28Australia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00031",
+      "title": "Afrika (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 13981 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Afrika%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00032",
+      "title": "Afrika (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 18548 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Afrika%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00033",
+      "title": "Afro Samurai (Europe) (En,Fr,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 3881 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Afro%20Samurai%20%28Europe%29%20%28En%2CFr%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00034",
+      "title": "Afro Samurai (USA) (En,Fr)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 3856 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Afro%20Samurai%20%28USA%29%20%28En%2CFr%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00035",
+      "title": "After Hours Athletes (Europe) (Beta) (2011-07-16)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 2612 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/After%20Hours%20Athletes%20%28Europe%29%20%28Beta%29%20%282011-07-16%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00036",
+      "title": "After Hours Athletes (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 2601 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/After%20Hours%20Athletes%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%2CPl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00037",
+      "title": "Agarest - Generations of War (Europe)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 14006 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Agarest%20-%20Generations%20of%20War%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00038",
+      "title": "Agarest - Generations of War 2 (Europe)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 14278 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Agarest%20-%20Generations%20of%20War%202%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00039",
+      "title": "Agarest - Generations of War Zero (Europe)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 14243 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Agarest%20-%20Generations%20of%20War%20Zero%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00040",
+      "title": "Agarest Senki (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 15664 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Agarest%20Senki%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00041",
+      "title": "Agarest Senki 2 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 13909 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Agarest%20Senki%202%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00042",
+      "title": "Agarest Senki Zero (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 17770 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Agarest%20Senki%20Zero%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00043",
+      "title": "Air Conflicts - Pacific Carriers (Europe) (En,Fr,De,Es,It,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 3274 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Air%20Conflicts%20-%20Pacific%20Carriers%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00044",
+      "title": "Air Conflicts - Pacific Carriers (USA) (En,Fr,De,Es,It,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 3274 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Air%20Conflicts%20-%20Pacific%20Carriers%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00045",
+      "title": "Air Conflicts - Secret Wars (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 2636 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Air%20Conflicts%20-%20Secret%20Wars%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00046",
+      "title": "Air Conflicts - Secret Wars (USA) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 2637 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Air%20Conflicts%20-%20Secret%20Wars%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00047",
+      "title": "Air Conflicts - Vietnam (Europe) (En,Fr,De,Es,It,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 4883 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Air%20Conflicts%20-%20Vietnam%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00048",
+      "title": "Air Conflicts - Vietnam (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 4886 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Air%20Conflicts%20-%20Vietnam%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00049",
+      "title": "Air Conflicts - Vietnam (USA) (En,Fr,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 4883 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Air%20Conflicts%20-%20Vietnam%20%28USA%29%20%28En%2CFr%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00050",
+      "title": "Akatsuki no Goei Trinity (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 6507 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Akatsuki%20no%20Goei%20Trinity%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00006",
+      "title": "AKB1-149 Ren'ai Sousenkyo (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 21723 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/AKB1-149%20Ren%27ai%20Sousenkyo%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00051",
+      "title": "Akiba's Trip - Undead & Undressed (Europe) (En,Ja)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 4772 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Akiba%27s%20Trip%20-%20Undead%20%26%20Undressed%20%28Europe%29%20%28En%2CJa%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00052",
+      "title": "Akiba's Trip - Undead & Undressed (USA) (En,Ja)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 4785 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Akiba%27s%20Trip%20-%20Undead%20%26%20Undressed%20%28USA%29%20%28En%2CJa%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00053",
+      "title": "Akiba's Trip 2 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 3864 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Akiba%27s%20Trip%202%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00054",
+      "title": "Akumajou Dracula - Lords of Shadow 2 (Japan) (En,Ja)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 4329 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Akumajou%20Dracula%20-%20Lords%20of%20Shadow%202%20%28Japan%29%20%28En%2CJa%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00055",
+      "title": "Alice - Madness Returns (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 4827 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Alice%20-%20Madness%20Returns%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00056",
+      "title": "Alice - Madness Returns (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 4632 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Alice%20-%20Madness%20Returns%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00057",
+      "title": "Alice - Madness Returns (USA) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 4827 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Alice%20-%20Madness%20Returns%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00058",
+      "title": "Alien - Isolation (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 9755 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Alien%20-%20Isolation%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00059",
+      "title": "Alien - Isolation (USA) (En,Fr,Es,Pt)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 9155 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Alien%20-%20Isolation%20%28USA%29%20%28En%2CFr%2CEs%2CPt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00060",
+      "title": "Aliens - Colonial Marines (Europe) (En,Fr,De,Es,It,Pl)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 6791 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Aliens%20-%20Colonial%20Marines%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00061",
+      "title": "Aliens - Colonial Marines (Russia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 6335 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Aliens%20-%20Colonial%20Marines%20%28Russia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00062",
+      "title": "Aliens - Colonial Marines (USA, Asia) (En,Fr,De,Es,It,Pl)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 6791 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Aliens%20-%20Colonial%20Marines%20%28USA%2C%20Asia%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00063",
+      "title": "Aliens vs. Predator (Asia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 6564 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Aliens%20vs.%20Predator%20%28Asia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00064",
+      "title": "Aliens vs. Predator (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 6564 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Aliens%20vs.%20Predator%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00065",
+      "title": "Aliens vs. Predator (Russia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 6044 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Aliens%20vs.%20Predator%20%28Russia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00066",
+      "title": "Aliens vs. Predator (USA) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 6564 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Aliens%20vs.%20Predator%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00067",
+      "title": "All About PlayStation Game Hits Vol. 1 (Asia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 15462 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/All%20About%20PlayStation%20Game%20Hits%20Vol.%201%20%28Asia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00068",
+      "title": "All-Pro Football 2K8 (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 3635 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/All-Pro%20Football%202K8%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00069",
+      "title": "Alone in the Dark (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 5978 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Alone%20in%20the%20Dark%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00070",
+      "title": "Alone in the Dark - Inferno (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 6010 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Alone%20in%20the%20Dark%20-%20Inferno%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00071",
+      "title": "Alone in the Dark - Inferno (USA) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 6010 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Alone%20in%20the%20Dark%20-%20Inferno%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00072",
+      "title": "Alpha Protocol (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 5769 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Alpha%20Protocol%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00073",
+      "title": "Alpha Protocol (USA) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 5769 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Alpha%20Protocol%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00074",
+      "title": "Amazing Spider-Man 2, The (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 8275 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Amazing%20Spider-Man%202%2C%20The%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00075",
+      "title": "Amazing Spider-Man 2, The (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 6189 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Amazing%20Spider-Man%202%2C%20The%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00076",
+      "title": "Amazing Spider-Man 2, The (Russia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 7079 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Amazing%20Spider-Man%202%2C%20The%20%28Russia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00077",
+      "title": "Amazing Spider-Man 2, The (USA) (En,Fr,Es,Pt)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 6603 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Amazing%20Spider-Man%202%2C%20The%20%28USA%29%20%28En%2CFr%2CEs%2CPt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00078",
+      "title": "Amazing Spider-Man, The (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 9047 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Amazing%20Spider-Man%2C%20The%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00079",
+      "title": "Amazing Spider-Man, The (USA) (En,Fr,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 7114 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Amazing%20Spider-Man%2C%20The%20%28USA%29%20%28En%2CFr%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00080",
+      "title": "Anarchy Reigns (Europe) (En,Ja,Fr,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 11755 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Anarchy%20Reigns%20%28Europe%29%20%28En%2CJa%2CFr%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00081",
+      "title": "Anarchy Reigns (USA) (En,Ja,Fr,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 11755 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Anarchy%20Reigns%20%28USA%29%20%28En%2CJa%2CFr%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00082",
+      "title": "Angel Love Online (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 2171 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Angel%20Love%20Online%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00083",
+      "title": "Angel Senki (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 2416 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Angel%20Senki%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00084",
+      "title": "Angry Birds Star Wars (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 708 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Angry%20Birds%20Star%20Wars%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00085",
+      "title": "Angry Birds Star Wars (Europe) (Ru,Ar)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 646 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Angry%20Birds%20Star%20Wars%20%28Europe%29%20%28Ru%2CAr%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00086",
+      "title": "Angry Birds Star Wars (USA) (En,Fr,Es,Pt)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 686 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Angry%20Birds%20Star%20Wars%20%28USA%29%20%28En%2CFr%2CEs%2CPt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00087",
+      "title": "Angry Birds Trilogy (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 2146 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Angry%20Birds%20Trilogy%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00088",
+      "title": "Angry Birds Trilogy (USA) (En,Fr)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 2189 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Angry%20Birds%20Trilogy%20%28USA%29%20%28En%2CFr%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00089",
+      "title": "Another Century's Episode R (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 19304 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Another%20Century%27s%20Episode%20R%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00090",
+      "title": "Ao no Eiyuu - Birds of Steel (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 5929 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Ao%20no%20Eiyuu%20-%20Birds%20of%20Steel%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00091",
+      "title": "Apache - Air Assault (Europe) (En,Fr,De,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 2249 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Apache%20-%20Air%20Assault%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00092",
+      "title": "Apache - Air Assault (USA) (En,Fr)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 1968 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Apache%20-%20Air%20Assault%20%28USA%29%20%28En%2CFr%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00093",
+      "title": "Apdojeog Yuhui - Mugen Souls (Korea)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 4126 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Apdojeog%20Yuhui%20-%20Mugen%20Souls%20%28Korea%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00094",
+      "title": "Apdojeog Yuhui - Mugen Souls Z (Korea)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 7844 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Apdojeog%20Yuhui%20-%20Mugen%20Souls%20Z%20%28Korea%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00095",
+      "title": "Ape Escape (Europe) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 3045 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Ape%20Escape%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CPl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00096",
+      "title": "April 2009 IDU 2.60 (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 10042 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/April%202009%20IDU%202.60%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00097",
+      "title": "Aquanaut's Holiday - Hidden Memories (Asia) (En,Zh)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 2983 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Aquanaut%27s%20Holiday%20-%20Hidden%20Memories%20%28Asia%29%20%28En%2CZh%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00098",
+      "title": "Aquanaut's Holiday - Kakusareta Kiroku (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 2946 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Aquanaut%27s%20Holiday%20-%20Kakusareta%20Kiroku%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00099",
+      "title": "Aquapazza - Aquaplus Dream Match (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 5582 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Aquapazza%20-%20Aquaplus%20Dream%20Match%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00100",
+      "title": "Aquapazza - Aquaplus Dream Match (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_a_part1) - 5681 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_a_part1/Aquapazza%20-%20Aquaplus%20Dream%20Match%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00119",
+      "title": "E-M Fall Refresh 3.40 IDU-IDU Update (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 11121 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/E-M%20Fall%20Refresh%203.40%20IDU-IDU%20Update%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00120",
+      "title": "E.X. Troopers (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 13805 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/E.X.%20Troopers%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00121",
+      "title": "EA Sports Active 2 - Personal Trainer (Europe) (En,Fr,De,Es,It,Nl)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 3766 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/EA%20Sports%20Active%202%20-%20Personal%20Trainer%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00122",
+      "title": "EA Sports Active 2 - Personal Trainer (USA) (En,Fr,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 3766 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/EA%20Sports%20Active%202%20-%20Personal%20Trainer%20%28USA%29%20%28En%2CFr%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00123",
+      "title": "EA Sports MMA (Europe) (En,Ja,Fr,De,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 6411 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/EA%20Sports%20MMA%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00124",
+      "title": "EA Sports MMA (USA) (En,Ja,Fr,De,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 6411 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/EA%20Sports%20MMA%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00125",
+      "title": "EA Sports Sougou Kakutougi (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 6406 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/EA%20Sports%20Sougou%20Kakutougi%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00126",
+      "title": "Earth Defense Force - Insect Armageddon (Europe)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4731 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Earth%20Defense%20Force%20-%20Insect%20Armageddon%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00127",
+      "title": "Earth Defense Force - Insect Armageddon (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4782 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Earth%20Defense%20Force%20-%20Insect%20Armageddon%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00128",
+      "title": "Earth Defense Force - Insect Armageddon (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4734 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Earth%20Defense%20Force%20-%20Insect%20Armageddon%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00129",
+      "title": "Earth Defense Force 2025 (Europe)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 3048 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Earth%20Defense%20Force%202025%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00130",
+      "title": "Earth Defense Force 2025 (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 3048 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Earth%20Defense%20Force%202025%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00131",
+      "title": "Eat Lead - Matt Hazard no Gyakushuu (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4728 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eat%20Lead%20-%20Matt%20Hazard%20no%20Gyakushuu%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00132",
+      "title": "Eat Lead - The Return of Matt Hazard (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 5837 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eat%20Lead%20-%20The%20Return%20of%20Matt%20Hazard%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00133",
+      "title": "Eat Lead - The Return of Matt Hazard (USA) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 5836 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eat%20Lead%20-%20The%20Return%20of%20Matt%20Hazard%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00134",
+      "title": "Echochrome II (Korea) (En,Zh,Ko)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 690 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Echochrome%20II%20%28Korea%29%20%28En%2CZh%2CKo%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00135",
+      "title": "Eiyuu Densetsu - Sen no Kiseki (Asia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 3686 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eiyuu%20Densetsu%20-%20Sen%20no%20Kiseki%20%28Asia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00136",
+      "title": "Eiyuu Densetsu - Sen no Kiseki (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 3732 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eiyuu%20Densetsu%20-%20Sen%20no%20Kiseki%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00137",
+      "title": "Eiyuu Densetsu - Sen no Kiseki II (Asia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4934 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eiyuu%20Densetsu%20-%20Sen%20no%20Kiseki%20II%20%28Asia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00138",
+      "title": "Eiyuu Densetsu - Sen no Kiseki II (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4892 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eiyuu%20Densetsu%20-%20Sen%20no%20Kiseki%20II%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00139",
+      "title": "Eiyuu Densetsu - Sora no Kiseki FC - Kai - HD Edition (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4857 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eiyuu%20Densetsu%20-%20Sora%20no%20Kiseki%20FC%20-%20Kai%20-%20HD%20Edition%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00140",
+      "title": "Eiyuu Densetsu - Sora no Kiseki SC - Kai - HD Edition (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 5823 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eiyuu%20Densetsu%20-%20Sora%20no%20Kiseki%20SC%20-%20Kai%20-%20HD%20Edition%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00141",
+      "title": "Eiyuu Densetsu - Sora no Kiseki the 3rd - Kai - HD Edition (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 5200 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eiyuu%20Densetsu%20-%20Sora%20no%20Kiseki%20the%203rd%20-%20Kai%20-%20HD%20Edition%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00142",
+      "title": "Eiyuu Senki (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 2962 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eiyuu%20Senki%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00143",
+      "title": "El Shaddai - Ascension of the Metatron (Europe) (En,Ja,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 7473 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/El%20Shaddai%20-%20Ascension%20of%20the%20Metatron%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00144",
+      "title": "El Shaddai - Ascension of the Metatron (Japan, Asia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 6893 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/El%20Shaddai%20-%20Ascension%20of%20the%20Metatron%20%28Japan%2C%20Asia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00145",
+      "title": "El Shaddai - Ascension of the Metatron (USA) (En,Ja,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 7473 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/El%20Shaddai%20-%20Ascension%20of%20the%20Metatron%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00146",
+      "title": "Elder Scrolls IV, The - Oblivion (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 14817 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20IV%2C%20The%20-%20Oblivion%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00147",
+      "title": "Elder Scrolls IV, The - Oblivion (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 5136 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20IV%2C%20The%20-%20Oblivion%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00148",
+      "title": "Elder Scrolls IV, The - Oblivion (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 5015 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20IV%2C%20The%20-%20Oblivion%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00149",
+      "title": "Elder Scrolls IV, The - Oblivion - 5th Anniversary Edition (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 19816 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20IV%2C%20The%20-%20Oblivion%20-%205th%20Anniversary%20Edition%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00150",
+      "title": "Elder Scrolls IV, The - Oblivion - Game of the Year Edition (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 19818 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20IV%2C%20The%20-%20Oblivion%20-%20Game%20of%20the%20Year%20Edition%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00151",
+      "title": "Elder Scrolls IV, The - Oblivion - Game of the Year Edition (Japan) (v01.01)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 5968 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20IV%2C%20The%20-%20Oblivion%20-%20Game%20of%20the%20Year%20Edition%20%28Japan%29%20%28v01.01%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00152",
+      "title": "Elder Scrolls IV, The - Oblivion - Game of the Year Edition (Japan) (v02.00)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 5968 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20IV%2C%20The%20-%20Oblivion%20-%20Game%20of%20the%20Year%20Edition%20%28Japan%29%20%28v02.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00153",
+      "title": "Elder Scrolls IV, The - Oblivion - Game of the Year Edition (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 5989 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20IV%2C%20The%20-%20Oblivion%20-%20Game%20of%20the%20Year%20Edition%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00154",
+      "title": "Elder Scrolls IV, The - Shivering Isles (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 5989 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20IV%2C%20The%20-%20Shivering%20Isles%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00155",
+      "title": "Elder Scrolls V, The - Skyrim (Asia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4649 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20V%2C%20The%20-%20Skyrim%20%28Asia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00156",
+      "title": "Elder Scrolls V, The - Skyrim (Europe) (Fr,De,Es,It) (v01.00)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 10405 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20V%2C%20The%20-%20Skyrim%20%28Europe%29%20%28Fr%2CDe%2CEs%2CIt%29%20%28v01.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00157",
+      "title": "Elder Scrolls V, The - Skyrim (Europe) (Fr,De,Es,It) (v02.00)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 10405 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20V%2C%20The%20-%20Skyrim%20%28Europe%29%20%28Fr%2CDe%2CEs%2CIt%29%20%28v02.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00158",
+      "title": "Elder Scrolls V, The - Skyrim (Europe, Australia) (v01.00)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4641 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20V%2C%20The%20-%20Skyrim%20%28Europe%2C%20Australia%29%20%28v01.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00159",
+      "title": "Elder Scrolls V, The - Skyrim (Europe, Australia) (v02.00)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4641 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20V%2C%20The%20-%20Skyrim%20%28Europe%2C%20Australia%29%20%28v02.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00160",
+      "title": "Elder Scrolls V, The - Skyrim (Japan) (v01.02)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4952 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20V%2C%20The%20-%20Skyrim%20%28Japan%29%20%28v01.02%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00161",
+      "title": "Elder Scrolls V, The - Skyrim (Japan) (v02.00)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4968 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20V%2C%20The%20-%20Skyrim%20%28Japan%29%20%28v02.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00162",
+      "title": "Elder Scrolls V, The - Skyrim (USA, Asia) (En,Fr,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 8280 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20V%2C%20The%20-%20Skyrim%20%28USA%2C%20Asia%29%20%28En%2CFr%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00163",
+      "title": "Elder Scrolls V, The - Skyrim - Legendary Edition (Asia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 6294 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20V%2C%20The%20-%20Skyrim%20-%20Legendary%20Edition%20%28Asia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00164",
+      "title": "Elder Scrolls V, The - Skyrim - Legendary Edition (Europe) (Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 17078 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20V%2C%20The%20-%20Skyrim%20-%20Legendary%20Edition%20%28Europe%29%20%28Fr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00165",
+      "title": "Elder Scrolls V, The - Skyrim - Legendary Edition (Europe, Australia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 6313 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20V%2C%20The%20-%20Skyrim%20-%20Legendary%20Edition%20%28Europe%2C%20Australia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00166",
+      "title": "Elder Scrolls V, The - Skyrim - Legendary Edition (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 6690 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20V%2C%20The%20-%20Skyrim%20-%20Legendary%20Edition%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00167",
+      "title": "Elder Scrolls V, The - Skyrim - Legendary Edition (USA) (En,Fr,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 13258 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Elder%20Scrolls%20V%2C%20The%20-%20Skyrim%20-%20Legendary%20Edition%20%28USA%29%20%28En%2CFr%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00168",
+      "title": "Enchant Arm (Japan) (PlayStation 3 the Best)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 11322 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Enchant%20Arm%20%28Japan%29%20%28PlayStation%203%20the%20Best%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00169",
+      "title": "Enchant Arm (Japan, Asia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 14720 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Enchant%20Arm%20%28Japan%2C%20Asia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00170",
+      "title": "Enchanted Arms (Europe)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 15513 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Enchanted%20Arms%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00171",
+      "title": "Enchanted Arms (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 15513 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Enchanted%20Arms%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00172",
+      "title": "End of Eternity (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 7594 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/End%20of%20Eternity%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00173",
+      "title": "Endcap Display - 2014 Holiday Refresh - Walmart (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 624 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Endcap%20Display%20-%202014%20Holiday%20Refresh%20-%20Walmart%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00174",
+      "title": "Endcap Display - 2015 Winter Refresh - Walmart (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 1323 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Endcap%20Display%20-%202015%20Winter%20Refresh%20-%20Walmart%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00175",
+      "title": "Enemy Front (Europe) (En,Fr,De,Es,It,Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 5114 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Enemy%20Front%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00176",
+      "title": "Enemy Front (Germany)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4748 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Enemy%20Front%20%28Germany%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00177",
+      "title": "Enemy Front (USA) (En,Fr,Es,Pt)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4940 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Enemy%20Front%20%28USA%29%20%28En%2CFr%2CEs%2CPt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00178",
+      "title": "Enemy Territory - Quake Wars (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 9993 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Enemy%20Territory%20-%20Quake%20Wars%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00179",
+      "title": "Enemy Territory - Quake Wars (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 7914 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Enemy%20Territory%20-%20Quake%20Wars%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00180",
+      "title": "Enemy Territory - Quake Wars (USA) (En,Fr)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 8472 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Enemy%20Territory%20-%20Quake%20Wars%20%28USA%29%20%28En%2CFr%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00181",
+      "title": "Enslaved - Odyssey to the West (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 5195 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Enslaved%20-%20Odyssey%20to%20the%20West%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00182",
+      "title": "Enslaved - Odyssey to the West (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4761 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Enslaved%20-%20Odyssey%20to%20the%20West%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00183",
+      "title": "Enslaved - Odyssey to the West (UK)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4749 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Enslaved%20-%20Odyssey%20to%20the%20West%20%28UK%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00184",
+      "title": "Enslaved - Odyssey to the West (USA) (En,Fr,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4967 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Enslaved%20-%20Odyssey%20to%20the%20West%20%28USA%29%20%28En%2CFr%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00185",
+      "title": "Era Glaciale 3, L' - L'Alba dei Dinosauri (Italy)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4202 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Era%20Glaciale%203%2C%20L%27%20-%20L%27Alba%20dei%20Dinosauri%20%28Italy%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00186",
+      "title": "Era Glaciale 4, L' - Continenti alla Deriva - Giochi Polari (Italy)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 3170 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Era%20Glaciale%204%2C%20L%27%20-%20Continenti%20alla%20Deriva%20-%20Giochi%20Polari%20%28Italy%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00187",
+      "title": "Escape Dead Island (Europe) (En,Fr,De,Es,It,Pt)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4710 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Escape%20Dead%20Island%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00188",
+      "title": "Escape Dead Island (USA) (En,Fr,De,Es,It,Pt)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4529 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Escape%20Dead%20Island%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00189",
+      "title": "Escha & Logy no Atelier - Tasogare no Sora no Renkinjutsushi (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 5815 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Escha%20%26%20Logy%20no%20Atelier%20-%20Tasogare%20no%20Sora%20no%20Renkinjutsushi%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00190",
+      "title": "Eternal Sonata (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 10596 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eternal%20Sonata%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00191",
+      "title": "Eternal Sonata (USA) (En,Fr)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 10594 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eternal%20Sonata%20%28USA%29%20%28En%2CFr%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00192",
+      "title": "Eureka Seven AO - Jungfrau no Hanabana-tachi - Game & OVA Hybrid Disc (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 31640 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eureka%20Seven%20AO%20-%20Jungfrau%20no%20Hanabana-tachi%20-%20Game%20%26%20OVA%20Hybrid%20Disc%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00193",
+      "title": "Everybody Dance (USA) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 18931 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Everybody%20Dance%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%2CPl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00194",
+      "title": "Everybody Dance 2 (Latin America) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 19919 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Everybody%20Dance%202%20%28Latin%20America%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%2CPl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00195",
+      "title": "Everybody Dance 3 (Latin America) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 18882 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Everybody%20Dance%203%20%28Latin%20America%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%2CPl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00196",
+      "title": "Everybody's Golf - World Tour (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 5956 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Everybody%27s%20Golf%20-%20World%20Tour%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00197",
+      "title": "Everybody's Golf 6 (Asia) (En,Zh)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 3404 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Everybody%27s%20Golf%206%20%28Asia%29%20%28En%2CZh%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00198",
+      "title": "Everyone Sing (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 7375 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Everyone%20Sing%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00199",
+      "title": "Evil Within, The (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 7258 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Evil%20Within%2C%20The%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00200",
+      "title": "Evil Within, The (Europe) (En,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 6560 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Evil%20Within%2C%20The%20%28Europe%29%20%28En%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00201",
+      "title": "Evil Within, The (Korea)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 6570 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Evil%20Within%2C%20The%20%28Korea%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00202",
+      "title": "Evil Within, The (USA) (En,Fr,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 7021 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Evil%20Within%2C%20The%20%28USA%29%20%28En%2CFr%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00203",
+      "title": "Extreme Racing Pure (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 5601 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Extreme%20Racing%20Pure%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00204",
+      "title": "Eye of Judgment, The (Europe) (En,Ja,Fr,De,Es,It,Zh)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 12722 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eye%20of%20Judgment%2C%20The%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00205",
+      "title": "Eye of Judgment, The (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 12722 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eye%20of%20Judgment%2C%20The%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00206",
+      "title": "Eye of Judgment, The (USA) (En,Ja,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 12722 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/Eye%20of%20Judgment%2C%20The%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00207",
+      "title": "EyeCreate (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 1172 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/EyeCreate%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00208",
+      "title": "EyePet & Friends (Europe) (Beta) (2011-11-11)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 7858 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/EyePet%20%26%20Friends%20%28Europe%29%20%28Beta%29%20%282011-11-11%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00209",
+      "title": "EyePet & Friends (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 7890 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/EyePet%20%26%20Friends%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%2CPl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00210",
+      "title": "EyePet & Friends (UK)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 7890 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/EyePet%20%26%20Friends%20%28UK%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00211",
+      "title": "EyePet & Friends (USA) (En,Fr,Es,Pt)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 7890 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/EyePet%20%26%20Friends%20%28USA%29%20%28En%2CFr%2CEs%2CPt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00212",
+      "title": "EyePet (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru) (v01.00)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 7381 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/EyePet%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%2CPl%2CRu%29%20%28v01.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00213",
+      "title": "EyePet (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru) (v02.00)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 7427 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/EyePet%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%2CPl%2CRu%29%20%28v02.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00214",
+      "title": "EyePet (Korea)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4484 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/EyePet%20%28Korea%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00215",
+      "title": "EyePet (USA) (En,Fr,Es,Pt)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4378 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/EyePet%20%28USA%29%20%28En%2CFr%2CEs%2CPt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00216",
+      "title": "EyePet - Move Edition (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_e) - 4378 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_e/EyePet%20-%20Move%20Edition%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%2CPl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00253",
+      "title": "Ice Age - Dawn of the Dinosaurs (USA) (En,Fr)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 4366 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Ice%20Age%20-%20Dawn%20of%20the%20Dinosaurs%20%28USA%29%20%28En%2CFr%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00254",
+      "title": "Ice Age 3 - Dawn of the Dinosaurs (Europe) (En,Fr,De,Es,Nl,Sv)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 5051 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Ice%20Age%203%20-%20Dawn%20of%20the%20Dinosaurs%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CNl%2CSv%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00255",
+      "title": "Ice Age 4 - Continental Drift - Arctic Games (Europe) (En,Fr,De,Es,Nl,Sv)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 3172 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Ice%20Age%204%20-%20Continental%20Drift%20-%20Arctic%20Games%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CNl%2CSv%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00256",
+      "title": "Ice Age 4 - Continental Drift - Arctic Games (Russia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 3170 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Ice%20Age%204%20-%20Continental%20Drift%20-%20Arctic%20Games%20%28Russia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00257",
+      "title": "Ico & Shadow of the Colossus (Europe, Australia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 8207 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Ico%20%26%20Shadow%20of%20the%20Colossus%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00258",
+      "title": "Ico & Shadow of the Colossus (UK)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 8207 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Ico%20%26%20Shadow%20of%20the%20Colossus%20%28UK%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00259",
+      "title": "Ico & Shadow of the Colossus Collection, The (USA) (En,Fr,Es) (Beta) (2011-01-13)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 8207 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Ico%20%26%20Shadow%20of%20the%20Colossus%20Collection%2C%20The%20%28USA%29%20%28En%2CFr%2CEs%29%20%28Beta%29%20%282011-01-13%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00260",
+      "title": "Ico & Shadow of the Colossus Collection, The (World) (En,Fr,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 11280 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Ico%20%26%20Shadow%20of%20the%20Colossus%20Collection%2C%20The%20%28World%29%20%28En%2CFr%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00261",
+      "title": "Ico (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1981 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Ico%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00262",
+      "title": "Idolmaster 2, The (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 5257 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%202%2C%20The%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00263",
+      "title": "Idolmaster Cinderella Girls, The - Gravure for You! Vol. 1 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1018 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%20Cinderella%20Girls%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%201%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00264",
+      "title": "Idolmaster Cinderella Girls, The - Gravure for You! Vol. 2 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 998 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%20Cinderella%20Girls%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%202%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00265",
+      "title": "Idolmaster Cinderella Girls, The - Gravure for You! Vol. 3 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1012 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%20Cinderella%20Girls%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%203%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00266",
+      "title": "Idolmaster Cinderella Girls, The - Gravure for You! Vol. 4 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 994 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%20Cinderella%20Girls%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%204%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00267",
+      "title": "Idolmaster Cinderella Girls, The - Gravure for You! Vol. 5 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1065 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%20Cinderella%20Girls%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%205%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00268",
+      "title": "Idolmaster Cinderella Girls, The - Gravure for You! Vol. 6 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1038 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%20Cinderella%20Girls%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%206%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00269",
+      "title": "Idolmaster Cinderella Girls, The - Gravure for You! Vol. 7 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1146 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%20Cinderella%20Girls%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%207%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00270",
+      "title": "Idolmaster Cinderella Girls, The - Gravure for You! Vol. 8 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1046 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%20Cinderella%20Girls%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%208%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00271",
+      "title": "Idolmaster Cinderella Girls, The - Gravure for You! Vol. 9 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1090 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%20Cinderella%20Girls%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%209%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00272",
+      "title": "Idolmaster, The - Gravure for You! Vol. 1 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1432 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%201%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00273",
+      "title": "Idolmaster, The - Gravure for You! Vol. 2 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1565 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%202%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00274",
+      "title": "Idolmaster, The - Gravure for You! Vol. 3 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1604 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%203%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00275",
+      "title": "Idolmaster, The - Gravure for You! Vol. 4 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1639 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%204%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00276",
+      "title": "Idolmaster, The - Gravure for You! Vol. 5 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1598 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%205%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00277",
+      "title": "Idolmaster, The - Gravure for You! Vol. 6 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1459 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%206%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00278",
+      "title": "Idolmaster, The - Gravure for You! Vol. 7 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1654 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%207%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00279",
+      "title": "Idolmaster, The - Gravure for You! Vol. 8 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1670 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%208%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00280",
+      "title": "Idolmaster, The - Gravure for You! Vol. 9 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1513 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%2C%20The%20-%20Gravure%20for%20You%21%20Vol.%209%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00281",
+      "title": "Idolmaster, The - One for All (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 5337 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Idolmaster%2C%20The%20-%20One%20for%20All%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00248",
+      "title": "IHF Handball Challenge 14 (Europe) (En,Fr,De,Es,Sv,Da)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1600 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/IHF%20Handball%20Challenge%2014%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CSv%2CDa%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00282",
+      "title": "Il-2 Shturmovik - Krylatye xishhniki (Russia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 4953 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Il-2%20Shturmovik%20-%20Krylatye%20xishhniki%20%28Russia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00249",
+      "title": "IL-2 Sturmovik - Birds of Prey (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 5304 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/IL-2%20Sturmovik%20-%20Birds%20of%20Prey%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00250",
+      "title": "IL-2 Sturmovik - Birds of Prey (USA) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 5304 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/IL-2%20Sturmovik%20-%20Birds%20of%20Prey%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00283",
+      "title": "Imabikisou (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 9161 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Imabikisou%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00284",
+      "title": "Incredible Hulk, The (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 6843 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Incredible%20Hulk%2C%20The%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00285",
+      "title": "Incredible Hulk, The (USA) (En,Fr)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 4832 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Incredible%20Hulk%2C%20The%20%28USA%29%20%28En%2CFr%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00306",
+      "title": "inFamous (Asia) (En,Zh,Ko)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 7288 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/inFamous%20%28Asia%29%20%28En%2CZh%2CKo%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00307",
+      "title": "inFamous (Europe) (Demo)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 7275 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/inFamous%20%28Europe%29%20%28Demo%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00308",
+      "title": "inFamous (Europe) (Fr,De,Es,It,Nl)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 7275 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/inFamous%20%28Europe%29%20%28Fr%2CDe%2CEs%2CIt%2CNl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00309",
+      "title": "inFamous (Europe, Australia) (En,Pt,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 7275 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/inFamous%20%28Europe%2C%20Australia%29%20%28En%2CPt%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00310",
+      "title": "inFamous (Poland)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 7275 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/inFamous%20%28Poland%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00311",
+      "title": "inFamous (USA) (En,Fr,Es) (v01.00)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 7292 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/inFamous%20%28USA%29%20%28En%2CFr%2CEs%29%20%28v01.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00312",
+      "title": "inFamous (USA) (En,Fr,Es) (v02.00)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 7300 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/inFamous%20%28USA%29%20%28En%2CFr%2CEs%29%20%28v02.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00313",
+      "title": "inFamous - Akumyou Takaki Otoko (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 7307 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/inFamous%20-%20Akumyou%20Takaki%20Otoko%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00314",
+      "title": "inFamous 2 (Europe, Australia) (En,Fr,De,Es,It,Nl,Pt,Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 14617 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/inFamous%202%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CPl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00315",
+      "title": "inFamous 2 (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 14634 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/inFamous%202%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00316",
+      "title": "inFamous 2 (Turkey)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 14617 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/inFamous%202%20%28Turkey%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00317",
+      "title": "inFamous 2 (UK)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 14617 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/inFamous%202%20%28UK%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00318",
+      "title": "inFamous 2 (USA) (En,Fr,Es,Pt) (v01.00)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 14617 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/inFamous%202%20%28USA%29%20%28En%2CFr%2CEs%2CPt%29%20%28v01.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00319",
+      "title": "inFamous 2 (USA) (En,Fr,Es,Pt) (v02.00)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 14625 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/inFamous%202%20%28USA%29%20%28En%2CFr%2CEs%2CPt%29%20%28v02.00%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00320",
+      "title": "inFamous 2 + MotorStorm Apocalypse - Spring Refresh 2011 3.60 IDU FW Update (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 10979 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/inFamous%202%20%2B%20MotorStorm%20Apocalypse%20-%20Spring%20Refresh%202011%203.60%20IDU%20FW%20Update%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00286",
+      "title": "Initial D - Extreme Stage (Asia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 6188 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Initial%20D%20-%20Extreme%20Stage%20%28Asia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00287",
+      "title": "Initial D - Extreme Stage (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 6193 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Initial%20D%20-%20Extreme%20Stage%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00288",
+      "title": "Injustice - Gods Among Us (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 9280 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Injustice%20-%20Gods%20Among%20Us%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00289",
+      "title": "Injustice - Gods Among Us (USA) (En,Fr,De,Es,It,Pt,Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 9374 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Injustice%20-%20Gods%20Among%20Us%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00290",
+      "title": "Injustice - Gods Among Us - Ultimate Edition (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 10175 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Injustice%20-%20Gods%20Among%20Us%20-%20Ultimate%20Edition%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00291",
+      "title": "Injustice - Gods Among Us - Ultimate Edition (USA) (En,Fr,De,Es,It,Pt,Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 10297 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Injustice%20-%20Gods%20Among%20Us%20-%20Ultimate%20Edition%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00292",
+      "title": "Injustice - Hero no Gekitotsu (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 8060 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Injustice%20-%20Hero%20no%20Gekitotsu%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00293",
+      "title": "Inline Display - 2014 Holiday Refresh - Walmart (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 1864 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Inline%20Display%20-%202014%20Holiday%20Refresh%20-%20Walmart%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00294",
+      "title": "Inline Video Player Display - 2015 Winter Refresh - Walmart (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 2534 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Inline%20Video%20Player%20Display%20-%202015%20Winter%20Refresh%20-%20Walmart%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00295",
+      "title": "International Cricket 2010 (Europe)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 3133 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/International%20Cricket%202010%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00296",
+      "title": "Inversion (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 3539 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Inversion%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00297",
+      "title": "Inversion (USA, Asia) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 3539 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Inversion%20%28USA%2C%20Asia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00298",
+      "title": "Invizimals - El Reino Escondido (Latin America) (En,Fr,Es,Pt)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 6038 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Invizimals%20-%20El%20Reino%20Escondido%20%28Latin%20America%29%20%28En%2CFr%2CEs%2CPt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00299",
+      "title": "Invizimals - The Lost Kingdom (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi,Pl,Ru)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 6949 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Invizimals%20-%20The%20Lost%20Kingdom%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%2CPl%2CRu%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00300",
+      "title": "Invizimals - The Lost Kingdom (Europe) (Es,It,Pt,El)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 6039 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Invizimals%20-%20The%20Lost%20Kingdom%20%28Europe%29%20%28Es%2CIt%2CPt%2CEl%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00301",
+      "title": "Iron Man (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 10786 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Iron%20Man%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00302",
+      "title": "Iron Man (USA) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 11808 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Iron%20Man%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00303",
+      "title": "Iron Man 2 (USA) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 7627 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Iron%20Man%202%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00304",
+      "title": "Iron Man 2 - The Video Game (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 7627 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Iron%20Man%202%20-%20The%20Video%20Game%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00305",
+      "title": "Iron Sky - Invasion (Europe) (En,Fr,De,Es,It,Pl,Cs)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 931 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/Iron%20Sky%20-%20Invasion%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPl%2CCs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00251",
+      "title": "IS - Infinite Stratos 2 - Ignition Hearts (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 2507 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/IS%20-%20Infinite%20Stratos%202%20-%20Ignition%20Hearts%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00252",
+      "title": "IS - Infinite Stratos 2 - Love and Purge (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_i) - 3874 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_i/IS%20-%20Infinite%20Stratos%202%20-%20Love%20and%20Purge%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00217",
+      "title": "Valkyria Chronicles (Europe)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 15074 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Valkyria%20Chronicles%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00219",
+      "title": "Valkyria Chronicles (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 15074 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Valkyria%20Chronicles%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00218",
+      "title": "Valkyria Chronicles (USA) (Beta) (2008-08-07)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 15038 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Valkyria%20Chronicles%20%28USA%29%20%28Beta%29%20%282008-08-07%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00220",
+      "title": "Vampire Rain - Altered Species (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 5827 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Vampire%20Rain%20-%20Altered%20Species%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00221",
+      "title": "Vampire Rain - Altered Species (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 5823 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Vampire%20Rain%20-%20Altered%20Species%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00222",
+      "title": "Vampire Rain - Altered Species (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 5827 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Vampire%20Rain%20-%20Altered%20Species%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00223",
+      "title": "Vampire Resurrection (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 598 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Vampire%20Resurrection%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00224",
+      "title": "Vancouver 2010 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 3203 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Vancouver%202010%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00225",
+      "title": "Vancouver 2010 (USA) (En,Fr,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 3210 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Vancouver%202010%20%28USA%29%20%28En%2CFr%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00226",
+      "title": "Vanquish (Europe) (Beta) (2010-06-28)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 5805 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Vanquish%20%28Europe%29%20%28Beta%29%20%282010-06-28%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00228",
+      "title": "Vanquish (Europe) (En,Ja,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 12113 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Vanquish%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00227",
+      "title": "Vanquish (Europe) (En,Ja,Fr,De,Es,It) (Demo)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 1209 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Vanquish%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29%20%28Demo%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00229",
+      "title": "Vanquish (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 12113 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Vanquish%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00230",
+      "title": "Vanquish (USA) (En,Ja,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 12113 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Vanquish%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00231",
+      "title": "Venetica (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 5714 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Venetica%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00232",
+      "title": "Venetica (USA) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 5714 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Venetica%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00233",
+      "title": "Viking - Battle for Asgard (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 4927 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Viking%20-%20Battle%20for%20Asgard%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00234",
+      "title": "Viking - Battle for Asgard (USA) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 4926 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Viking%20-%20Battle%20for%20Asgard%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00235",
+      "title": "Virtua Fighter 5 (Europe) (En,Ja,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 4091 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Virtua%20Fighter%205%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00236",
+      "title": "Virtua Fighter 5 (Japan, Asia)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 4092 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Virtua%20Fighter%205%20%28Japan%2C%20Asia%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00237",
+      "title": "Virtua Fighter 5 (USA) (En,Ja,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 4091 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Virtua%20Fighter%205%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00238",
+      "title": "Virtua Tennis 2009 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 3987 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Virtua%20Tennis%202009%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00239",
+      "title": "Virtua Tennis 2009 (USA) (En,Fr,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 3987 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Virtua%20Tennis%202009%20%28USA%29%20%28En%2CFr%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00240",
+      "title": "Virtua Tennis 3 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 4583 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Virtua%20Tennis%203%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00241",
+      "title": "Virtua Tennis 3 (USA) (En,Ja,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 4583 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Virtua%20Tennis%203%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00242",
+      "title": "Virtua Tennis 4 (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 3386 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Virtua%20Tennis%204%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00243",
+      "title": "Virtua Tennis 4 (USA) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 3386 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Virtua%20Tennis%204%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00244",
+      "title": "Voice of Germany, The - Vol. 2 (Germany) (En,De)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 4507 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Voice%20of%20Germany%2C%20The%20-%20Vol.%202%20%28Germany%29%20%28En%2CDe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00245",
+      "title": "Voice, The - I Want You (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 9135 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Voice%2C%20The%20-%20I%20Want%20You%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00246",
+      "title": "Voz Vol. 2, La (Spain) (En,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 5223 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Voz%20Vol.%202%2C%20La%20%28Spain%29%20%28En%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00247",
+      "title": "Voz Vol. 3, La (Spain) (En,Es)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_v) - 5507 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_v/Voz%20Vol.%203%2C%20La%20%28Spain%29%20%28En%2CEs%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00101",
+      "title": "Yaiba - Ninja Gaiden Z (Europe) (En,Ja,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 5479 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Yaiba%20-%20Ninja%20Gaiden%20Z%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00102",
+      "title": "Yaiba - Ninja Gaiden Z (Japan) (En,Ja,Fr,De,Es,It,Zh)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 5482 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Yaiba%20-%20Ninja%20Gaiden%20Z%20%28Japan%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00103",
+      "title": "Yaiba - Ninja Gaiden Z (USA) (En,Ja,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 5479 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Yaiba%20-%20Ninja%20Gaiden%20Z%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00104",
+      "title": "Yakuza - Dead Souls (Europe)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 20718 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Yakuza%20-%20Dead%20Souls%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00105",
+      "title": "Yakuza - Dead Souls (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 20718 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Yakuza%20-%20Dead%20Souls%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00106",
+      "title": "Yakuza 3 (Europe)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 20692 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Yakuza%203%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00107",
+      "title": "Yakuza 3 (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 20692 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Yakuza%203%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00108",
+      "title": "Yakuza 4 (Europe)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 22285 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Yakuza%204%20%28Europe%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00109",
+      "title": "Yakuza 4 (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 22285 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Yakuza%204%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00110",
+      "title": "Yamasa Digi World SP - Bounty Killer (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 1978 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Yamasa%20Digi%20World%20SP%20-%20Bounty%20Killer%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00112",
+      "title": "Yamasa Digi World SP - Pachi-Slot Sengoku Musou (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 3178 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Yamasa%20Digi%20World%20SP%20-%20Pachi-Slot%20Sengoku%20Musou%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00111",
+      "title": "Yamasa Digi World SP - Pachi-Slot Sengoku Musou (Japan) (Taikenban)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 1902 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Yamasa%20Digi%20World%20SP%20-%20Pachi-Slot%20Sengoku%20Musou%20%28Japan%29%20%28Taikenban%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00113",
+      "title": "Yoostar 2 - In the Movies (Europe) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 7039 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Yoostar%202%20-%20In%20the%20Movies%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00114",
+      "title": "Yoostar 2 - In the Movies (USA) (En,Fr,De,Es,It)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 7039 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Yoostar%202%20-%20In%20the%20Movies%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00115",
+      "title": "Yoru no Nai Kuni (Japan)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 4766 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Yoru%20no%20Nai%20Kuni%20%28Japan%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00116",
+      "title": "You Don't Know Jack (USA)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 2539 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/You%20Don%27t%20Know%20Jack%20%28USA%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00117",
+      "title": "Young Justice - Legacy (Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Fi)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 2263 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Young%20Justice%20-%20Legacy%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CFi%29.iso"
+        }
+      ]
+    },
+    {
+      "titleId": "PS3-00118",
+      "title": "Young Justice - Legacy (USA) (En,Fr,Es,Pt)",
+      "version": "1.0",
+      "description": "PS3 direct from Archive.org (sony_playstation3_y) - 2263 MB",
+      "downloadLinks": [
+        {
+          "name": "Archive.org direct",
+          "url": "https://archive.org/download/sony_playstation3_y/Young%20Justice%20-%20Legacy%20%28USA%29%20%28En%2CFr%2CEs%2CPt%29.iso"
+        }
+      ]
+    }
+  ]
 }
