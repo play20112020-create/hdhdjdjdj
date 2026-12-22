@@ -1,20 +1,79 @@
-name: Build Catalog
-on:
-  workflow_dispatch:
-permissions:
-  contents: write
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.x'
-      - run: python build_catalog.py
-      - run: |
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
-          git add ps2-archive.json ps3-archive.json
-          git commit -m "Update catalogs" || echo "No changes"
-          git push
+import json
+import urllib.request
+import urllib.parse
+import re
+import sys
+
+HEADERS = {"User-Agent": "PS5CatalogBuilder/1.0"}
+
+def fetch_json(url):
+    req = urllib.request.Request(url, headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=60) as r:
+        raw = r.read().decode("utf-8", errors="replace")
+        return json.loads(raw)
+
+def clean_title(filename):
+    name = filename.rsplit("/", 1)[-1]
+    name = re.sub(r"\.(iso|chd|cso|7z|zip)$", "", name, flags=re.I)
+    return name.replace("_", " ").strip()
+
+def build_ps2():
+    ident = "playstation-2-games-iso"
+    print("Fetching metadata for " + ident)
+    meta = fetch_json("https://archive.org/metadata/" + ident)
+    files = meta.get("files", [])
+    print("Total files: " + str(len(files)))
+
+    entries = []
+    idx = 1
+    for f in files:
+        name = f.get("name", "")
+        lower = name.lower()
+        if not lower.endswith((".iso", ".chd", ".cso")):
+            continue
+        try:
+            size = int(f.get("size", 0))
+        except Exception:
+            size = 0
+        if size < 50 * 1024 * 1024:
+            continue
+
+        url = "https://archive.org/download/" + ident + "/" + urllib.parse.quote(name, safe="")
+        title = clean_title(name)
+        entries.append({
+            "titleId": "PS2-%05d" % idx,
+            "title": title,
+            "version": "1.0",
+            "description": "PS2 direct from Archive.org - %d MB" % round(size / 1024 / 1024),
+            "downloadLinks": [{"name": "Archive.org direct", "url": url}]
+        })
+        idx += 1
+
+    entries.sort(key=lambda x: x["title"].lower())
+    return entries
+
+def main():
+    try:
+        ps2_entries = build_ps2()
+    except Exception as e:
+        print("PS2 error: " + str(e), file=sys.stderr)
+        ps2_entries = []
+
+    with open("ps2-archive.json", "w", encoding="utf-8") as f:
+        json.dump({
+            "name": "PS2 Archive.org Collection",
+            "description": "Direct PS2 ISO downloads from Archive.org",
+            "packages": ps2_entries
+        }, f, indent=2)
+
+    with open("ps3-archive.json", "w", encoding="utf-8") as f:
+        json.dump({
+            "name": "PS3 Archive.org Collection",
+            "description": "Direct PS3 ISO downloads from Archive.org",
+            "packages": []
+        }, f, indent=2)
+
+    print("Done: " + str(len(ps2_entries)) + " PS2 entries")
+
+if __name__ == "__main__":
+    main()
